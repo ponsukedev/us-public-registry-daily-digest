@@ -1,0 +1,27 @@
+name: Daily US Public-Registry Filings Digest
+
+on:
+  schedule:
+    - cron: "0 14 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-digest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate daily HTML, RSS, and Markdown digests
+        run: python generate_daily_digests.py
+      - name: Commit and push updated digests
+        run: |
+          git config user.name "public-data-digest-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add README.md docs/ digests/
+          git diff --staged --quiet || git commit -m "chore: daily public-registry digest $(date -u +%Y-%m-%d)"
+          git push
