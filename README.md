@@ -1,4 +1,4 @@
-# Daily US Public-Registry Filings Digest (2026-12-10)
+# Daily US Public-Registry Filings Digest (2026-12-11)
 
 Automated daily preview of live **SEC Form D private raises**, **SEC 8-K corporate events**, **USASpending GovCon recompete contracts**, **USPTO/USITC Section 337 IP notices**, **SEC Form 4 insider filings**, and **openFDA recalls & shortages**.
 
@@ -15,20 +15,20 @@ Use the full **Apify API / MCP / n8n Actors** below for historical amendment dif
 | **FDA Recalls, Drug Shortages & 510(k) Monitor** | `gdz/fda-recalls-shortages-510k-monitor` | [Open on Apify Store](https://apify.com/gdz/fda-recalls-shortages-510k-monitor) |
 
 ## 1. Latest SEC Form D / D/A Private Capital Raises
-- **2026-12-09** — San Diego Angel Conference Fund VIII, LLC  (CIK 0002169588) *(Form D • San Diego, CA)*
-- **2026-12-09** — Observity, Inc.  (CIK 0002169526) *(Form D • Brambleton, VA)*
-- **2026-12-09** — Targa Quantitative Fund LP  (CIK 0002169505) *(Form D • Palm Beach Gardens, FL)*
-- **2026-12-09** — JONAIncorporated  (CIK 0002169412) *(Form D • Indianapolis, IN)*
-- **2026-12-09** — Cortado Angel Fund, LP  (CIK 0002169406) *(Form D • Oklahoma City, OK)*
+- **2026-12-10** — ICA Investco, LLC  (CIK 0002169827) *(Form D • Westport, CT)*
+- **2026-12-10** — Polen Credit Opportunities Fund LLC  (CIK 0002169803) *(Form D • Waltham, MA)*
+- **2026-12-10** — INTELLIGENCE FUND a Series of FOG Ventures Fund III LLC  (CIK 0002169796) *(Form D • Lewes, DE)*
+- **2026-12-10** — Chamberlain Group, LLC/MA  (CIK 0002169759) *(Form D • Great Barrington, MA)*
+- **2026-12-10** — Praeverus Corp  (CIK 0002169732) *(Form D • Lewisville, TX)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [SEC Form D Funding Diff & Entity Monitor](https://apify.com/gdz/sec-form-d-funding-diff-monitor)
 
 ## 2. Latest SEC 8-K Executive & Material Corporate Events
 - **2026-12-08** — ESAB Corp  (ESAB)  (CIK 0001877322) *(Items 5.02, 7.01, 9.01)*
-- **2026-12-07** — SUI Group Holdings Ltd.  (SUIG)  (CIK 0001425355) *(Items 1.01, 5.02, 7.01, 9.01)*
-- **2026-12-07** — ProPetro Holding Corp.  (PUMP)  (CIK 0001680247) *(Items 5.02, 9.01)*
-- **2026-12-07** — Cboe Global Markets, Inc.  (CBOE)  (CIK 0001374310) *(Items 5.02, 9.01)*
 - **2026-12-09** — Permian Resources Corp  (PR)  (CIK 0001658566) *(Items 5.02, 7.01, 9.01)*
+- **2026-12-08** — ACNB CORP  (ACNB)  (CIK 0000715579) *(Items 5.02, 8.01)*
+- **2026-12-09** — Federal Home Loan Bank of Boston  (CIK 0001331463) *(Items 5.02, 9.01)*
+- **2026-12-08** — KULR Technology Group, Inc.  (KULR)  (CIK 0001662684) *(Items 5.02, 7.01, 9.01)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [SEC 8-K Executive, M&A & Material Contract Monitor](https://apify.com/gdz/sec-8k-material-events-monitor)
 
@@ -51,11 +51,11 @@ Use the full **Apify API / MCP / n8n Actors** below for historical amendment dif
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [US IP, Trademark & Patent Docket Monitor](https://apify.com/gdz/us-ip-trademark-patent-monitor)
 
 ## 5. Latest SEC Form 4 Insider Ownership Filings
-- **2026-12-09** — Windrum Jill  (CIK 0002153313) *(Form 4 • Accession 0002153313-26-000009)*
-- **2026-12-09** — Yetimoglu John  (CIK 0002150506) *(Form 4 • Accession 0002150506-26-000009)*
-- **2026-12-09** — Narayanadas Vivek  (CIK 0002146790) *(Form 4 • Accession 0002146790-26-000037)*
-- **2026-12-09** — Olender James  (CIK 0002145573) *(Form 4 • Accession 0002145573-26-000002)*
-- **2026-12-09** — Bhagwakar Ranjana N  (CIK 0002139756) *(Form 4 • Accession 0002139756-26-000007)*
+- **2026-12-10** — Floering Bradley Robert  (CIK 0002166707) *(Form 4 • Accession 0002166707-26-000001)*
+- **2026-12-10** — Rosenberg Joachim  (CIK 0002165369) *(Form 4 • Accession 0002165369-26-000006)*
+- **2026-12-10** — Clark Christopher William  (CIK 0002153768) *(Form 4 • Accession 0002153768-26-000005)*
+- **2026-12-10** — Parker Nicholas P.  (CIK 0002152188) *(Form 4 • Accession 0002152188-26-000009)*
+- **2026-12-10** — Engelman Jeffrey  (CIK 0002142172) *(Form 4 • Accession 0002142172-26-000005)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [SEC Form 4 Insider Cluster Buy & Sell Monitor](https://apify.com/gdz/sec-form-4-insider-cluster-monitor)
 
