@@ -1,4 +1,4 @@
-# Daily US Public-Registry Filings Digest (2026-12-11)
+# Daily US Public-Registry Filings Digest (2026-12-12)
 
 Automated daily preview of live **SEC Form D private raises**, **SEC 8-K corporate events**, **USASpending GovCon recompete contracts**, **USPTO/USITC Section 337 IP notices**, **SEC Form 4 insider filings**, and **openFDA recalls & shortages**.
 
@@ -15,47 +15,47 @@ Use the full **Apify API / MCP / n8n Actors** below for historical amendment dif
 | **FDA Recalls, Drug Shortages & 510(k) Monitor** | `gdz/fda-recalls-shortages-510k-monitor` | [Open on Apify Store](https://apify.com/gdz/fda-recalls-shortages-510k-monitor) |
 
 ## 1. Latest SEC Form D / D/A Private Capital Raises
-- **2026-12-10** — ICA Investco, LLC  (CIK 0002169827) *(Form D • Westport, CT)*
-- **2026-12-10** — Polen Credit Opportunities Fund LLC  (CIK 0002169803) *(Form D • Waltham, MA)*
-- **2026-12-10** — INTELLIGENCE FUND a Series of FOG Ventures Fund III LLC  (CIK 0002169796) *(Form D • Lewes, DE)*
-- **2026-12-10** — Chamberlain Group, LLC/MA  (CIK 0002169759) *(Form D • Great Barrington, MA)*
-- **2026-12-10** — Praeverus Corp  (CIK 0002169732) *(Form D • Lewisville, TX)*
+- **2026-12-11** — NP Grandshire Estates Investors LLC  (CIK 0002169969) *(Form D • Bloomfield Hills, MI)*
+- **2026-12-11** — Linchpin Dogwood LLC  (CIK 0002169968) *(Form D • Humble, TX)*
+- **2026-12-11** — Akademia Master Minds LLC  (CIK 0002169962) *(Form D • Bradenton, FL)*
+- **2026-12-11** — Epic Ski Lakes, LLC  (CIK 0002169959) *(Form D • Meridian, ID)*
+- **2026-12-11** — Realty Force Technologies, Inc.  (CIK 0002169943) *(Form D • Denver, CO)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [SEC Form D Funding Diff & Entity Monitor](https://apify.com/gdz/sec-form-d-funding-diff-monitor)
 
 ## 2. Latest SEC 8-K Executive & Material Corporate Events
-- **2026-12-08** — ESAB Corp  (ESAB)  (CIK 0001877322) *(Items 5.02, 7.01, 9.01)*
+- **2026-12-11** — Waterstone Financial, Inc.  (WSBF)  (CIK 0001569994) *(Items 5.02, 9.01)*
 - **2026-12-09** — Permian Resources Corp  (PR)  (CIK 0001658566) *(Items 5.02, 7.01, 9.01)*
-- **2026-12-08** — ACNB CORP  (ACNB)  (CIK 0000715579) *(Items 5.02, 8.01)*
+- **2026-12-11** — PERRIGO Co plc  (PRGO)  (CIK 0001585364) *(Items 5.02, 7.01, 9.01)*
 - **2026-12-09** — Federal Home Loan Bank of Boston  (CIK 0001331463) *(Items 5.02, 9.01)*
-- **2026-12-08** — KULR Technology Group, Inc.  (KULR)  (CIK 0001662684) *(Items 5.02, 7.01, 9.01)*
+- **2026-12-11** — BEST BUY CO INC  (BBY)  (CIK 0000764478) *(Items 5.02, 7.01, 9.01)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [SEC 8-K Executive, M&A & Material Contract Monitor](https://apify.com/gdz/sec-8k-material-events-monitor)
 
 ## 3. Mid-Market Federal Contracts ($250k–$25M) & Recompete Dates
+- **2027-02-15** — KPMG LLP (Department of the Treasury) *($24,974,096 • Ends 2027-02-15)*
 - **2026-12-24** — MIAMI WIIPICA, LLC (Department of Homeland Security) *($24,914,656 • Ends 2026-12-24)*
 - **2029-11-30** — AERO SIMULATION, INC. (Department of Homeland Security) *($24,890,286 • Ends 2029-11-30)*
-- **2028-09-30** — CALIFORNIA INSTITUTE OF TECHNOLOGY (National Aeronautics and Space Administration) *($24,829,513 • Ends 2028-09-30)*
-- **2027-12-12** — SPATIAL FRONT INC (Department of Transportation) *($24,828,221 • Ends 2027-12-12)*
-- **2029-12-06** — CONTI FEDERAL SERVICES, LLC (National Aeronautics and Space Administration) *($24,823,561 • Ends 2029-12-06)*
+- **2027-02-09** — LS TECHNOLOGIES LLC (Department of Transportation) *($24,861,149 • Ends 2027-02-09)*
+- **2027-09-30** — NVT TECHNOLOGIES INC (Department of Health and Human Services) *($24,830,803 • Ends 2027-09-30)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [GovCon Recompete & Federal Contract Intel](https://apify.com/gdz/govcon-recompete-award-monitor)
 
 ## 4. Latest USPTO & USITC Section 337 IP Notices
+- **2026-12-11** — Certain Electronic Control Units and Products Containing the Same; Notice of Institution of Investigation *(Notice)*
+- **2026-12-11** — Certain Dynamic Random Access Memory (DRAM) Devices and Nand Flash Memory Devices, Products Containing the Sam *(Notice)*
 - **2026-12-07** — Certain Balloon Dilation Devices, Systems, and Components Thereof; Notice of a Final Determination Finding a V *(Notice)*
 - **2026-12-03** — Certain Steel Nails From Malaysia, Oman, South Korea, Taiwan, and Vietnam *(Notice)*
 - **2026-11-30** — Certain Mobile Electronic Devices; Notice of the Commission's Final Determination Finding a Violation of Secti *(Notice)*
-- **2026-11-30** — Grant of Interim Extension of the Term of U.S. Patent No. 7,319,099; Bitopertin (GlyT1 inhibitor) Oral Tablets *(Notice)*
-- **2026-11-24** — Certain Dynamic Random Access Memory (DRAM) Devices, Products Containing the Same, and Components Thereof (III *(Notice)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [US IP, Trademark & Patent Docket Monitor](https://apify.com/gdz/us-ip-trademark-patent-monitor)
 
 ## 5. Latest SEC Form 4 Insider Ownership Filings
-- **2026-12-10** — Floering Bradley Robert  (CIK 0002166707) *(Form 4 • Accession 0002166707-26-000001)*
-- **2026-12-10** — Rosenberg Joachim  (CIK 0002165369) *(Form 4 • Accession 0002165369-26-000006)*
-- **2026-12-10** — Clark Christopher William  (CIK 0002153768) *(Form 4 • Accession 0002153768-26-000005)*
-- **2026-12-10** — Parker Nicholas P.  (CIK 0002152188) *(Form 4 • Accession 0002152188-26-000009)*
-- **2026-12-10** — Engelman Jeffrey  (CIK 0002142172) *(Form 4 • Accession 0002142172-26-000005)*
+- **2026-12-11** — Graupmann Erin Elizabeth  (CIK 0002169554) *(Form 4 • Accession 0002169554-26-000004)*
+- **2026-12-11** — Parker Nicholas P.  (CIK 0002152188) *(Form 4 • Accession 0002152188-26-000012)*
+- **2026-12-11** — Narayanadas Vivek  (CIK 0002146790) *(Form 4 • Accession 0002146790-26-000039)*
+- **2026-12-11** — Roberts Richard J. Jr.  (CIK 0002142321) *(Form 4 • Accession 0002142321-26-000006)*
+- **2026-12-11** — Roeder Clinton William  (CIK 0002141866) *(Form 4 • Accession 0002141866-26-000010)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [SEC Form 4 Insider Cluster Buy & Sell Monitor](https://apify.com/gdz/sec-form-4-insider-cluster-monitor)
 

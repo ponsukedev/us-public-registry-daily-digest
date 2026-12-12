@@ -4,114 +4,114 @@
     <title>Daily US Public-Registry Filings Digest</title>
     <link>https://apify.com/gdz</link>
     <description>Daily previews of SEC Form D raises, SEC 8-K events, GovCon recompetes, USPTO/USITC Section 337 IP notices, Form 4 filings, and openFDA updates.</description>
-    <lastBuildDate>Fri, 11 Dec 2026 07:04:06 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 07:01:37 +0000</lastBuildDate>
     <item>
-      <title>[SEC Form D Funding Diff &amp; Entity Monitor] ICA Investco, LLC  (CIK 0002169827)</title>
+      <title>[SEC Form D Funding Diff &amp; Entity Monitor] NP Grandshire Estates Investors LLC  (CIK 0002169969)</title>
       <link>https://apify.com/gdz/sec-form-d-funding-diff-monitor</link>
-      <description>2026-12-10 — Form D • Westport, CT. Full enriched JSON + AI brief available via Apify/MCP.</description>
-      <pubDate>Fri, 11 Dec 2026 07:04:06 +0000</pubDate>
+      <description>2026-12-11 — Form D • Bloomfield Hills, MI. Full enriched JSON + AI brief available via Apify/MCP.</description>
+      <pubDate>Sat, 12 Dec 2026 07:01:37 +0000</pubDate>
     </item>
     <item>
-      <title>[SEC Form D Funding Diff &amp; Entity Monitor] Polen Credit Opportunities Fund LLC  (CIK 0002169803)</title>
+      <title>[SEC Form D Funding Diff &amp; Entity Monitor] Linchpin Dogwood LLC  (CIK 0002169968)</title>
       <link>https://apify.com/gdz/sec-form-d-funding-diff-monitor</link>
-      <description>2026-12-10 — Form D • Waltham, MA. Full enriched JSON + AI brief available via Apify/MCP.</description>
-      <pubDate>Fri, 11 Dec 2026 07:04:06 +0000</pubDate>
+      <description>2026-12-11 — Form D • Humble, TX. Full enriched JSON + AI brief available via Apify/MCP.</description>
+      <pubDate>Sat, 12 Dec 2026 07:01:37 +0000</pubDate>
     </item>
     <item>
-      <title>[SEC Form D Funding Diff &amp; Entity Monitor] INTELLIGENCE FUND a Series of FOG Ventures Fund III LLC  (CIK 0002169796)</title>
+      <title>[SEC Form D Funding Diff &amp; Entity Monitor] Akademia Master Minds LLC  (CIK 0002169962)</title>
       <link>https://apify.com/gdz/sec-form-d-funding-diff-monitor</link>
-      <description>2026-12-10 — Form D • Lewes, DE. Full enriched JSON + AI brief available via Apify/MCP.</description>
-      <pubDate>Fri, 11 Dec 2026 07:04:06 +0000</pubDate>
+      <description>2026-12-11 — Form D • Bradenton, FL. Full enriched JSON + AI brief available via Apify/MCP.</description>
+      <pubDate>Sat, 12 Dec 2026 07:01:37 +0000</pubDate>
     </item>
     <item>
-      <title>[SEC 8-K Executive, M&amp;A &amp; Material Contract Monitor] ESAB Corp  (ESAB)  (CIK 0001877322)</title>
+      <title>[SEC 8-K Executive, M&amp;A &amp; Material Contract Monitor] Waterstone Financial, Inc.  (WSBF)  (CIK 0001569994)</title>
       <link>https://apify.com/gdz/sec-8k-material-events-monitor</link>
-      <description>2026-12-08 — Items 5.02, 7.01, 9.01. Full enriched JSON + AI brief available via Apify/MCP.</description>
-      <pubDate>Fri, 11 Dec 2026 07:04:06 +0000</pubDate>
+      <description>2026-12-11 — Items 5.02, 9.01. Full enriched JSON + AI brief available via Apify/MCP.</description>
+      <pubDate>Sat, 12 Dec 2026 07:01:37 +0000</pubDate>
     </item>
     <item>
       <title>[SEC 8-K Executive, M&amp;A &amp; Material Contract Monitor] Permian Resources Corp  (PR)  (CIK 0001658566)</title>
       <link>https://apify.com/gdz/sec-8k-material-events-monitor</link>
       <description>2026-12-09 — Items 5.02, 7.01, 9.01. Full enriched JSON + AI brief available via Apify/MCP.</description>
-      <pubDate>Fri, 11 Dec 2026 07:04:06 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 07:01:37 +0000</pubDate>
     </item>
     <item>
-      <title>[SEC 8-K Executive, M&amp;A &amp; Material Contract Monitor] ACNB CORP  (ACNB)  (CIK 0000715579)</title>
+      <title>[SEC 8-K Executive, M&amp;A &amp; Material Contract Monitor] PERRIGO Co plc  (PRGO)  (CIK 0001585364)</title>
       <link>https://apify.com/gdz/sec-8k-material-events-monitor</link>
-      <description>2026-12-08 — Items 5.02, 8.01. Full enriched JSON + AI brief available via Apify/MCP.</description>
-      <pubDate>Fri, 11 Dec 2026 07:04:06 +0000</pubDate>
+      <description>2026-12-11 — Items 5.02, 7.01, 9.01. Full enriched JSON + AI brief available via Apify/MCP.</description>
+      <pubDate>Sat, 12 Dec 2026 07:01:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>[GovCon Recompete &amp; Federal Contract Intel] KPMG LLP (Department of the Treasury)</title>
+      <link>https://apify.com/gdz/govcon-recompete-award-monitor</link>
+      <description>2027-02-15 — $24,974,096 • Ends 2027-02-15. Full enriched JSON + AI brief available via Apify/MCP.</description>
+      <pubDate>Sat, 12 Dec 2026 07:01:37 +0000</pubDate>
     </item>
     <item>
       <title>[GovCon Recompete &amp; Federal Contract Intel] MIAMI WIIPICA, LLC (Department of Homeland Security)</title>
       <link>https://apify.com/gdz/govcon-recompete-award-monitor</link>
       <description>2026-12-24 — $24,914,656 • Ends 2026-12-24. Full enriched JSON + AI brief available via Apify/MCP.</description>
-      <pubDate>Fri, 11 Dec 2026 07:04:06 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 07:01:37 +0000</pubDate>
     </item>
     <item>
       <title>[GovCon Recompete &amp; Federal Contract Intel] AERO SIMULATION, INC. (Department of Homeland Security)</title>
       <link>https://apify.com/gdz/govcon-recompete-award-monitor</link>
       <description>2029-11-30 — $24,890,286 • Ends 2029-11-30. Full enriched JSON + AI brief available via Apify/MCP.</description>
-      <pubDate>Fri, 11 Dec 2026 07:04:06 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 07:01:37 +0000</pubDate>
     </item>
     <item>
-      <title>[GovCon Recompete &amp; Federal Contract Intel] CALIFORNIA INSTITUTE OF TECHNOLOGY (National Aeronautics and Space Administration)</title>
-      <link>https://apify.com/gdz/govcon-recompete-award-monitor</link>
-      <description>2028-09-30 — $24,829,513 • Ends 2028-09-30. Full enriched JSON + AI brief available via Apify/MCP.</description>
-      <pubDate>Fri, 11 Dec 2026 07:04:06 +0000</pubDate>
+      <title>[US IP, Trademark &amp; Patent Docket Monitor] Certain Electronic Control Units and Products Containing the Same; Notice of Institution of Investigation</title>
+      <link>https://apify.com/gdz/us-ip-trademark-patent-monitor</link>
+      <description>2026-12-11 — Notice. Full enriched JSON + AI brief available via Apify/MCP.</description>
+      <pubDate>Sat, 12 Dec 2026 07:01:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>[US IP, Trademark &amp; Patent Docket Monitor] Certain Dynamic Random Access Memory (DRAM) Devices and Nand Flash Memory Devices, Products Containing the Sam</title>
+      <link>https://apify.com/gdz/us-ip-trademark-patent-monitor</link>
+      <description>2026-12-11 — Notice. Full enriched JSON + AI brief available via Apify/MCP.</description>
+      <pubDate>Sat, 12 Dec 2026 07:01:37 +0000</pubDate>
     </item>
     <item>
       <title>[US IP, Trademark &amp; Patent Docket Monitor] Certain Balloon Dilation Devices, Systems, and Components Thereof; Notice of a Final Determination Finding a V</title>
       <link>https://apify.com/gdz/us-ip-trademark-patent-monitor</link>
       <description>2026-12-07 — Notice. Full enriched JSON + AI brief available via Apify/MCP.</description>
-      <pubDate>Fri, 11 Dec 2026 07:04:06 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 07:01:37 +0000</pubDate>
     </item>
     <item>
-      <title>[US IP, Trademark &amp; Patent Docket Monitor] Certain Steel Nails From Malaysia, Oman, South Korea, Taiwan, and Vietnam</title>
-      <link>https://apify.com/gdz/us-ip-trademark-patent-monitor</link>
-      <description>2026-12-03 — Notice. Full enriched JSON + AI brief available via Apify/MCP.</description>
-      <pubDate>Fri, 11 Dec 2026 07:04:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>[US IP, Trademark &amp; Patent Docket Monitor] Certain Mobile Electronic Devices; Notice of the Commission&#x27;s Final Determination Finding a Violation of Secti</title>
-      <link>https://apify.com/gdz/us-ip-trademark-patent-monitor</link>
-      <description>2026-11-30 — Notice. Full enriched JSON + AI brief available via Apify/MCP.</description>
-      <pubDate>Fri, 11 Dec 2026 07:04:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>[SEC Form 4 Insider Cluster Buy &amp; Sell Monitor] Floering Bradley Robert  (CIK 0002166707)</title>
+      <title>[SEC Form 4 Insider Cluster Buy &amp; Sell Monitor] Graupmann Erin Elizabeth  (CIK 0002169554)</title>
       <link>https://apify.com/gdz/sec-form-4-insider-cluster-monitor</link>
-      <description>2026-12-10 — Form 4 • Accession 0002166707-26-000001. Full enriched JSON + AI brief available via Apify/MCP.</description>
-      <pubDate>Fri, 11 Dec 2026 07:04:06 +0000</pubDate>
+      <description>2026-12-11 — Form 4 • Accession 0002169554-26-000004. Full enriched JSON + AI brief available via Apify/MCP.</description>
+      <pubDate>Sat, 12 Dec 2026 07:01:37 +0000</pubDate>
     </item>
     <item>
-      <title>[SEC Form 4 Insider Cluster Buy &amp; Sell Monitor] Rosenberg Joachim  (CIK 0002165369)</title>
+      <title>[SEC Form 4 Insider Cluster Buy &amp; Sell Monitor] Parker Nicholas P.  (CIK 0002152188)</title>
       <link>https://apify.com/gdz/sec-form-4-insider-cluster-monitor</link>
-      <description>2026-12-10 — Form 4 • Accession 0002165369-26-000006. Full enriched JSON + AI brief available via Apify/MCP.</description>
-      <pubDate>Fri, 11 Dec 2026 07:04:06 +0000</pubDate>
+      <description>2026-12-11 — Form 4 • Accession 0002152188-26-000012. Full enriched JSON + AI brief available via Apify/MCP.</description>
+      <pubDate>Sat, 12 Dec 2026 07:01:37 +0000</pubDate>
     </item>
     <item>
-      <title>[SEC Form 4 Insider Cluster Buy &amp; Sell Monitor] Clark Christopher William  (CIK 0002153768)</title>
+      <title>[SEC Form 4 Insider Cluster Buy &amp; Sell Monitor] Narayanadas Vivek  (CIK 0002146790)</title>
       <link>https://apify.com/gdz/sec-form-4-insider-cluster-monitor</link>
-      <description>2026-12-10 — Form 4 • Accession 0002153768-26-000005. Full enriched JSON + AI brief available via Apify/MCP.</description>
-      <pubDate>Fri, 11 Dec 2026 07:04:06 +0000</pubDate>
+      <description>2026-12-11 — Form 4 • Accession 0002146790-26-000039. Full enriched JSON + AI brief available via Apify/MCP.</description>
+      <pubDate>Sat, 12 Dec 2026 07:01:37 +0000</pubDate>
     </item>
     <item>
       <title>[FDA Recalls, Drug Shortages &amp; 510(k) Monitor] Breckenridge Pharmaceutical, Inc. — Propranolol Hydrochloride, 60 mg, Extended-Release Capsules, USP, 100-count bott</title>
       <link>https://apify.com/gdz/fda-recalls-shortages-510k-monitor</link>
       <description>2026-12-02 — Class II • Ongoing. Full enriched JSON + AI brief available via Apify/MCP.</description>
-      <pubDate>Fri, 11 Dec 2026 07:04:06 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 07:01:37 +0000</pubDate>
     </item>
     <item>
       <title>[FDA Recalls, Drug Shortages &amp; 510(k) Monitor] American Health Packaging — Oxycodone Hydrochloride Tablets, USP, 5 mg, 100 Tablets per carton (10 x 10 unit</title>
       <link>https://apify.com/gdz/fda-recalls-shortages-510k-monitor</link>
       <description>2026-12-02 — Class II • Ongoing. Full enriched JSON + AI brief available via Apify/MCP.</description>
-      <pubDate>Fri, 11 Dec 2026 07:04:06 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 07:01:37 +0000</pubDate>
     </item>
     <item>
       <title>[FDA Recalls, Drug Shortages &amp; 510(k) Monitor] Advanced Cosmetic Research Laboratories, Inc. — shield labs BODY ACNE WASH (benzoyl peroxide10%), 8.5 fl oz / 250 mL bottles, Di</title>
       <link>https://apify.com/gdz/fda-recalls-shortages-510k-monitor</link>
       <description>2026-11-25 — Class II • Ongoing. Full enriched JSON + AI brief available via Apify/MCP.</description>
-      <pubDate>Fri, 11 Dec 2026 07:04:06 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 07:01:37 +0000</pubDate>
     </item>
   </channel>
 </rss>
