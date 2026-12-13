@@ -1,4 +1,4 @@
-# Daily US Public-Registry Filings Digest (2026-12-12)
+# Daily US Public-Registry Filings Digest (2026-12-13)
 
 Automated daily preview of live **SEC Form D private raises**, **SEC 8-K corporate events**, **USASpending GovCon recompete contracts**, **USPTO/USITC Section 337 IP notices**, **SEC Form 4 insider filings**, and **openFDA recalls & shortages**.
 
@@ -25,10 +25,10 @@ Use the full **Apify API / MCP / n8n Actors** below for historical amendment dif
 
 ## 2. Latest SEC 8-K Executive & Material Corporate Events
 - **2026-12-11** — Waterstone Financial, Inc.  (WSBF)  (CIK 0001569994) *(Items 5.02, 9.01)*
-- **2026-12-09** — Permian Resources Corp  (PR)  (CIK 0001658566) *(Items 5.02, 7.01, 9.01)*
 - **2026-12-11** — PERRIGO Co plc  (PRGO)  (CIK 0001585364) *(Items 5.02, 7.01, 9.01)*
-- **2026-12-09** — Federal Home Loan Bank of Boston  (CIK 0001331463) *(Items 5.02, 9.01)*
 - **2026-12-11** — BEST BUY CO INC  (BBY)  (CIK 0000764478) *(Items 5.02, 7.01, 9.01)*
+- **2026-12-10** — ADAMAS TRUST, INC.  (ADAM, ADAMG, ADAMH, ADAMI, ADAMK, ADAML, ADAMM, ADAMN, ADAMO, ADAMZ)  (CIK 0001273685) *(Items 5.02, 7.01, 8.01, 9.01)*
+- **2026-12-10** — EDISON INTERNATIONAL  (EIX)  (CIK 0000827052) *(Items 5.02, 7.01, 9.01)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [SEC 8-K Executive, M&A & Material Contract Monitor](https://apify.com/gdz/sec-8k-material-events-monitor)
 
@@ -36,17 +36,17 @@ Use the full **Apify API / MCP / n8n Actors** below for historical amendment dif
 - **2027-02-15** — KPMG LLP (Department of the Treasury) *($24,974,096 • Ends 2027-02-15)*
 - **2026-12-24** — MIAMI WIIPICA, LLC (Department of Homeland Security) *($24,914,656 • Ends 2026-12-24)*
 - **2029-11-30** — AERO SIMULATION, INC. (Department of Homeland Security) *($24,890,286 • Ends 2029-11-30)*
+- **2027-04-30** — NAVARRO RESEARCH AND ENGINEERING, INC. (Department of Energy) *($24,887,370 • Ends 2027-04-30)*
 - **2027-02-09** — LS TECHNOLOGIES LLC (Department of Transportation) *($24,861,149 • Ends 2027-02-09)*
-- **2027-09-30** — NVT TECHNOLOGIES INC (Department of Health and Human Services) *($24,830,803 • Ends 2027-09-30)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [GovCon Recompete & Federal Contract Intel](https://apify.com/gdz/govcon-recompete-award-monitor)
 
 ## 4. Latest USPTO & USITC Section 337 IP Notices
+- **2026-12-14** — Certain Glass Substrates for Liquid Crystal Displays, Products Containing the Same, and Methods for Manufactur *(Notice)*
 - **2026-12-11** — Certain Electronic Control Units and Products Containing the Same; Notice of Institution of Investigation *(Notice)*
 - **2026-12-11** — Certain Dynamic Random Access Memory (DRAM) Devices and Nand Flash Memory Devices, Products Containing the Sam *(Notice)*
 - **2026-12-07** — Certain Balloon Dilation Devices, Systems, and Components Thereof; Notice of a Final Determination Finding a V *(Notice)*
 - **2026-12-03** — Certain Steel Nails From Malaysia, Oman, South Korea, Taiwan, and Vietnam *(Notice)*
-- **2026-11-30** — Certain Mobile Electronic Devices; Notice of the Commission's Final Determination Finding a Violation of Secti *(Notice)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [US IP, Trademark & Patent Docket Monitor](https://apify.com/gdz/us-ip-trademark-patent-monitor)
 
