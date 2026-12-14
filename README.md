@@ -1,4 +1,4 @@
-# Daily US Public-Registry Filings Digest (2026-12-13)
+# Daily US Public-Registry Filings Digest (2026-12-14)
 
 Automated daily preview of live **SEC Form D private raises**, **SEC 8-K corporate events**, **USASpending GovCon recompete contracts**, **USPTO/USITC Section 337 IP notices**, **SEC Form 4 insider filings**, and **openFDA recalls & shortages**.
 
@@ -27,8 +27,8 @@ Use the full **Apify API / MCP / n8n Actors** below for historical amendment dif
 - **2026-12-11** — Waterstone Financial, Inc.  (WSBF)  (CIK 0001569994) *(Items 5.02, 9.01)*
 - **2026-12-11** — PERRIGO Co plc  (PRGO)  (CIK 0001585364) *(Items 5.02, 7.01, 9.01)*
 - **2026-12-11** — BEST BUY CO INC  (BBY)  (CIK 0000764478) *(Items 5.02, 7.01, 9.01)*
-- **2026-12-10** — ADAMAS TRUST, INC.  (ADAM, ADAMG, ADAMH, ADAMI, ADAMK, ADAML, ADAMM, ADAMN, ADAMO, ADAMZ)  (CIK 0001273685) *(Items 5.02, 7.01, 8.01, 9.01)*
-- **2026-12-10** — EDISON INTERNATIONAL  (EIX)  (CIK 0000827052) *(Items 5.02, 7.01, 9.01)*
+- **2026-12-11** — KKR Infrastructure Conglomerate LLC  (CIK 0001948056) *(Items 5.02, 5.07, 8.01)*
+- **2026-12-11** — SILVER BOW MINING CORP.  (SBMT)  (CIK 0002067674) *(Items 1.01, 5.02, 9.01)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [SEC 8-K Executive, M&A & Material Contract Monitor](https://apify.com/gdz/sec-8k-material-events-monitor)
 
