@@ -1,4 +1,4 @@
-# Daily US Public-Registry Filings Digest (2026-12-14)
+# Daily US Public-Registry Filings Digest (2026-12-15)
 
 Automated daily preview of live **SEC Form D private raises**, **SEC 8-K corporate events**, **USASpending GovCon recompete contracts**, **USPTO/USITC Section 337 IP notices**, **SEC Form 4 insider filings**, and **openFDA recalls & shortages**.
 
@@ -15,20 +15,20 @@ Use the full **Apify API / MCP / n8n Actors** below for historical amendment dif
 | **FDA Recalls, Drug Shortages & 510(k) Monitor** | `gdz/fda-recalls-shortages-510k-monitor` | [Open on Apify Store](https://apify.com/gdz/fda-recalls-shortages-510k-monitor) |
 
 ## 1. Latest SEC Form D / D/A Private Capital Raises
-- **2026-12-11** — NP Grandshire Estates Investors LLC  (CIK 0002169969) *(Form D • Bloomfield Hills, MI)*
-- **2026-12-11** — Linchpin Dogwood LLC  (CIK 0002169968) *(Form D • Humble, TX)*
-- **2026-12-11** — Akademia Master Minds LLC  (CIK 0002169962) *(Form D • Bradenton, FL)*
-- **2026-12-11** — Epic Ski Lakes, LLC  (CIK 0002169959) *(Form D • Meridian, ID)*
-- **2026-12-11** — Realty Force Technologies, Inc.  (CIK 0002169943) *(Form D • Denver, CO)*
+- **2026-12-15** — PG Houston Industrial DST  (CIK 0002170288) *(Form D • Atlanta, GA)*
+- **2026-12-15** — Newport News URS Solutions, LLC  (CIK 0002170278) *(Form D • Round Rock, TX)*
+- **2026-12-15** — Odyssey 415 Nahua LLC  (CIK 0002170120) *(Form D • Honolulu, HI)*
+- **2026-12-15** — QT Finance IV LLC  (CIK 0002170109) *(Form D • Dover, DE)*
+- **2026-12-15** — QT Finance 4 LLC  (CIK 0002170082) *(Form D • Dover, DE)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [SEC Form D Funding Diff & Entity Monitor](https://apify.com/gdz/sec-form-d-funding-diff-monitor)
 
 ## 2. Latest SEC 8-K Executive & Material Corporate Events
-- **2026-12-11** — Waterstone Financial, Inc.  (WSBF)  (CIK 0001569994) *(Items 5.02, 9.01)*
-- **2026-12-11** — PERRIGO Co plc  (PRGO)  (CIK 0001585364) *(Items 5.02, 7.01, 9.01)*
-- **2026-12-11** — BEST BUY CO INC  (BBY)  (CIK 0000764478) *(Items 5.02, 7.01, 9.01)*
-- **2026-12-11** — KKR Infrastructure Conglomerate LLC  (CIK 0001948056) *(Items 5.02, 5.07, 8.01)*
-- **2026-12-11** — SILVER BOW MINING CORP.  (SBMT)  (CIK 0002067674) *(Items 1.01, 5.02, 9.01)*
+- **2026-12-14** — AMERICAN VANGUARD CORP  (AVD)  (CIK 0000005981) *(Items 5.02, 5.05, 9.01)*
+- **2026-12-14** — Somitos Corp.  (SMIO)  (CIK 0002074643) *(Items 5.02)*
+- **2026-12-14** — SYNOPSYS INC  (SNPS)  (CIK 0000883241) *(Items 5.02)*
+- **2026-12-14** — Planet 13 Holdings Inc.  (PLNH)  (CIK 0001813452) *(Items 2.01, 3.03, 5.01, 5.02, 5.03, 7.01, 9.01)*
+- **2026-12-14** — LINCOLN NATIONAL CORP  (LNC, LNC-PD)  (CIK 0000059558) *(Items 5.02, 7.01, 9.01)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [SEC 8-K Executive, M&A & Material Contract Monitor](https://apify.com/gdz/sec-8k-material-events-monitor)
 
@@ -42,29 +42,29 @@ Use the full **Apify API / MCP / n8n Actors** below for historical amendment dif
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [GovCon Recompete & Federal Contract Intel](https://apify.com/gdz/govcon-recompete-award-monitor)
 
 ## 4. Latest USPTO & USITC Section 337 IP Notices
+- **2026-12-15** — Certain Flash-Spun Nonwoven Materials and Products Containing Same; Notice of Final Determination Finding a Vi *(Notice)*
 - **2026-12-14** — Certain Glass Substrates for Liquid Crystal Displays, Products Containing the Same, and Methods for Manufactur *(Notice)*
 - **2026-12-11** — Certain Electronic Control Units and Products Containing the Same; Notice of Institution of Investigation *(Notice)*
 - **2026-12-11** — Certain Dynamic Random Access Memory (DRAM) Devices and Nand Flash Memory Devices, Products Containing the Sam *(Notice)*
 - **2026-12-07** — Certain Balloon Dilation Devices, Systems, and Components Thereof; Notice of a Final Determination Finding a V *(Notice)*
-- **2026-12-03** — Certain Steel Nails From Malaysia, Oman, South Korea, Taiwan, and Vietnam *(Notice)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [US IP, Trademark & Patent Docket Monitor](https://apify.com/gdz/us-ip-trademark-patent-monitor)
 
 ## 5. Latest SEC Form 4 Insider Ownership Filings
-- **2026-12-11** — Graupmann Erin Elizabeth  (CIK 0002169554) *(Form 4 • Accession 0002169554-26-000004)*
-- **2026-12-11** — Parker Nicholas P.  (CIK 0002152188) *(Form 4 • Accession 0002152188-26-000012)*
-- **2026-12-11** — Narayanadas Vivek  (CIK 0002146790) *(Form 4 • Accession 0002146790-26-000039)*
-- **2026-12-11** — Roberts Richard J. Jr.  (CIK 0002142321) *(Form 4 • Accession 0002142321-26-000006)*
-- **2026-12-11** — Roeder Clinton William  (CIK 0002141866) *(Form 4 • Accession 0002141866-26-000010)*
+- **2026-12-15** — In Weiyee  (CIK 0002125808) *(Form 4 • Accession 0001493152-26-056754)*
+- **2026-12-15** — Yang Donghao  (CIK 0001501343) *(Form 4 • Accession 0001193125-26-496653)*
+- **2026-12-15** — Wang Yanjun  (CIK 0002113214) *(Form 4 • Accession 0001193125-26-496586)*
+- **2026-12-15** — Henderson Lisa Kimberly  (CIK 0002169747) *(Form 4 • Accession 0001104659-26-137109)*
+- **2026-12-15** — Ngan Edith Manling  (CIK 0002120004) *(Form 4 • Accession 0000950103-26-019241)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [SEC Form 4 Insider Cluster Buy & Sell Monitor](https://apify.com/gdz/sec-form-4-insider-cluster-monitor)
 
 ## 6. Latest FDA Recalls, Drug Shortages & 510(k) Clearances
+- **2026-12-09** — Evaric Pharmaceuticals Inc. — Pantoprazole Sodium Delayed Release Tablets, USP, 40 mg, 1000-count bottle, Rx o *(Class II • Ongoing)*
+- **2026-12-09** — GLENMARK PHARMACEUTICALS INC — Phytonadione Injectable Emulsion, USP, 10 mg/mL, 25 x 1 Single-Dose Ampuls, Rx o *(Not Yet Classified • Ongoing)*
+- **2026-12-09** — Game Changer Products, LLC — 10 Day Forecast, 3200mg per capsule, Dietary Supplement, packaged in cards of 1  *(Class I • Ongoing)*
 - **2026-12-02** — Breckenridge Pharmaceutical, Inc. — Propranolol Hydrochloride, 60 mg, Extended-Release Capsules, USP, 100-count bott *(Class II • Ongoing)*
 - **2026-12-02** — American Health Packaging — Oxycodone Hydrochloride Tablets, USP, 5 mg, 100 Tablets per carton (10 x 10 unit *(Class II • Ongoing)*
-- **2026-11-25** — Advanced Cosmetic Research Laboratories, Inc. — shield labs BODY ACNE WASH (benzoyl peroxide10%), 8.5 fl oz / 250 mL bottles, Di *(Class II • Ongoing)*
-- **2026-11-25** — Teva Pharmaceuticals USA, Inc — Dasatinib Tablets, 100 mg, 30 Tablets per bottle, Rx only, Manufactured For: Tev *(Class II • Ongoing)*
-- **2026-11-25** — Eugia US LLC — Vancomycin Hydrochloride for Injection USP, 1.25 g per vial, 30 mL vials, packag *(Class I • Ongoing)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [FDA Recalls, Drug Shortages & 510(k) Monitor](https://apify.com/gdz/fda-recalls-shortages-510k-monitor)
 
