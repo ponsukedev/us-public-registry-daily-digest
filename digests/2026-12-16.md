@@ -15,11 +15,11 @@ Use the full **Apify API / MCP / n8n Actors** below for historical amendment dif
 | **FDA Recalls, Drug Shortages & 510(k) Monitor** | `gdz/fda-recalls-shortages-510k-monitor` | [Open on Apify Store](https://apify.com/gdz/fda-recalls-shortages-510k-monitor) |
 
 ## 1. Latest SEC Form D / D/A Private Capital Raises
-- **2026-12-15** — VeraWest PreDev I LLC  (CIK 0002170443) *(Form D • Newark, DE)*
-- **2026-12-15** — SafeLife Inc.  (CIK 0002170404) *(Form D • Minneapolis, MN)*
-- **2026-12-15** — Ares European Fund Solutions SICAV - Ares Diversified Private Equity Fund  (CIK 0002170401) *(Form D • Luxembourg)*
-- **2026-12-15** — OpenMotion AI, Inc  (CIK 0002170397) *(Form D • Dripping Springs, TX)*
-- **2026-12-15** — Batch Buddy Inc.  (CIK 0002170334) *(Form D • Newark, DE)*
+- **2026-12-16** — SOVRA AI, Inc.  (CIK 0002170726) *(Form D • Houston, TX)*
+- **2026-12-16** — Multifamily Reset Fund I, LLC  (CIK 0002170709) *(Form D • Palm Beach Gardens, FL)*
+- **2026-12-16** — Price Warrior Holdings, LP  (CIK 0002170676) *(Form D • Portsmouth, NH)*
+- **2026-12-16** — AltSpot, Inc.  (CIK 0002170653) *(Form D • Santa Monica, CA)*
+- **2026-12-16** — NITRA SERIES OF VUVP FUND LLC  (CIK 0002170584) *(Form D • Austin, TX)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [SEC Form D Funding Diff & Entity Monitor](https://apify.com/gdz/sec-form-d-funding-diff-monitor)
 
@@ -42,20 +42,20 @@ Use the full **Apify API / MCP / n8n Actors** below for historical amendment dif
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [GovCon Recompete & Federal Contract Intel](https://apify.com/gdz/govcon-recompete-award-monitor)
 
 ## 4. Latest USPTO & USITC Section 337 IP Notices
+- **2026-12-16** — Certain Bicycle Trainers and Components Thereof; Notice of a Commission Determination Not To Review an Initial *(Notice)*
 - **2026-12-15** — Certain Flash-Spun Nonwoven Materials and Products Containing Same; Notice of Final Determination Finding a Vi *(Notice)*
 - **2026-12-14** — Certain Glass Substrates for Liquid Crystal Displays, Products Containing the Same, and Methods for Manufactur *(Notice)*
 - **2026-12-11** — Certain Electronic Control Units and Products Containing the Same; Notice of Institution of Investigation *(Notice)*
 - **2026-12-11** — Certain Dynamic Random Access Memory (DRAM) Devices and Nand Flash Memory Devices, Products Containing the Sam *(Notice)*
-- **2026-12-07** — Certain Balloon Dilation Devices, Systems, and Components Thereof; Notice of a Final Determination Finding a V *(Notice)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [US IP, Trademark & Patent Docket Monitor](https://apify.com/gdz/us-ip-trademark-patent-monitor)
 
 ## 5. Latest SEC Form 4 Insider Ownership Filings
-- **2026-12-15** — Lo John Hsing-Chien  (CIK 0002170123) *(Form 4 • Accession 0002170123-26-000009)*
-- **2026-12-15** — Ulrich Christian  (CIK 0002167276) *(Form 4 • Accession 0002167276-26-000004)*
-- **2026-12-15** — Delehant Michael J.  (CIK 0002167265) *(Form 4 • Accession 0002167265-26-000002)*
-- **2026-12-15** — Hussain Mohammad  (CIK 0002158436) *(Form 4 • Accession 0002158436-26-000004)*
-- **2026-12-15** — DiCiollo Anthony J  (CIK 0002157538) *(Form 4 • Accession 0002157538-26-000006)*
+- **2026-12-16** — Elliott Kristi  (CIK 0002170321) *(Form 4 • Accession 0002170321-26-000004)*
+- **2026-12-16** — Cohen Andrew Phillip  (CIK 0002159441) *(Form 4 • Accession 0002159441-26-000007)*
+- **2026-12-16** — Brenner Eric D.  (CIK 0002136316) *(Form 4 • Accession 0002136316-26-000007)*
+- **2026-12-16** — Fitzgerald Buffum Shannon  (CIK 0002132897) *(Form 4 • Accession 0002132897-26-000013)*
+- **2026-12-16** — Schwietz John L  (CIK 0002129863) *(Form 4 • Accession 0002129863-26-000014)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [SEC Form 4 Insider Cluster Buy & Sell Monitor](https://apify.com/gdz/sec-form-4-insider-cluster-monitor)
 
