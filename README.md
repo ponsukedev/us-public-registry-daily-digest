@@ -1,4 +1,4 @@
-# Daily US Public-Registry Filings Digest (2026-12-15)
+# Daily US Public-Registry Filings Digest (2026-12-16)
 
 Automated daily preview of live **SEC Form D private raises**, **SEC 8-K corporate events**, **USASpending GovCon recompete contracts**, **USPTO/USITC Section 337 IP notices**, **SEC Form 4 insider filings**, and **openFDA recalls & shortages**.
 
@@ -15,11 +15,11 @@ Use the full **Apify API / MCP / n8n Actors** below for historical amendment dif
 | **FDA Recalls, Drug Shortages & 510(k) Monitor** | `gdz/fda-recalls-shortages-510k-monitor` | [Open on Apify Store](https://apify.com/gdz/fda-recalls-shortages-510k-monitor) |
 
 ## 1. Latest SEC Form D / D/A Private Capital Raises
-- **2026-12-15** — PG Houston Industrial DST  (CIK 0002170288) *(Form D • Atlanta, GA)*
-- **2026-12-15** — Newport News URS Solutions, LLC  (CIK 0002170278) *(Form D • Round Rock, TX)*
-- **2026-12-15** — Odyssey 415 Nahua LLC  (CIK 0002170120) *(Form D • Honolulu, HI)*
-- **2026-12-15** — QT Finance IV LLC  (CIK 0002170109) *(Form D • Dover, DE)*
-- **2026-12-15** — QT Finance 4 LLC  (CIK 0002170082) *(Form D • Dover, DE)*
+- **2026-12-15** — VeraWest PreDev I LLC  (CIK 0002170443) *(Form D • Newark, DE)*
+- **2026-12-15** — SafeLife Inc.  (CIK 0002170404) *(Form D • Minneapolis, MN)*
+- **2026-12-15** — Ares European Fund Solutions SICAV - Ares Diversified Private Equity Fund  (CIK 0002170401) *(Form D • Luxembourg)*
+- **2026-12-15** — OpenMotion AI, Inc  (CIK 0002170397) *(Form D • Dripping Springs, TX)*
+- **2026-12-15** — Batch Buddy Inc.  (CIK 0002170334) *(Form D • Newark, DE)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [SEC Form D Funding Diff & Entity Monitor](https://apify.com/gdz/sec-form-d-funding-diff-monitor)
 
@@ -28,16 +28,16 @@ Use the full **Apify API / MCP / n8n Actors** below for historical amendment dif
 - **2026-12-14** — Somitos Corp.  (SMIO)  (CIK 0002074643) *(Items 5.02)*
 - **2026-12-14** — SYNOPSYS INC  (SNPS)  (CIK 0000883241) *(Items 5.02)*
 - **2026-12-14** — Planet 13 Holdings Inc.  (PLNH)  (CIK 0001813452) *(Items 2.01, 3.03, 5.01, 5.02, 5.03, 7.01, 9.01)*
-- **2026-12-14** — LINCOLN NATIONAL CORP  (LNC, LNC-PD)  (CIK 0000059558) *(Items 5.02, 7.01, 9.01)*
+- **2026-12-15** — Outdoor Specialty Products, Inc.  (ODRS)  (CIK 0001610718) *(Items 3.02, 5.01, 5.02, 9.01)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [SEC 8-K Executive, M&A & Material Contract Monitor](https://apify.com/gdz/sec-8k-material-events-monitor)
 
 ## 3. Mid-Market Federal Contracts ($250k–$25M) & Recompete Dates
 - **2027-02-15** — KPMG LLP (Department of the Treasury) *($24,974,096 • Ends 2027-02-15)*
 - **2026-12-24** — MIAMI WIIPICA, LLC (Department of Homeland Security) *($24,914,656 • Ends 2026-12-24)*
+- **2027-04-23** — BOREALIS ENTERPRISES LLC (Department of Homeland Security) *($24,907,592 • Ends 2027-04-23)*
 - **2029-11-30** — AERO SIMULATION, INC. (Department of Homeland Security) *($24,890,286 • Ends 2029-11-30)*
 - **2027-04-30** — NAVARRO RESEARCH AND ENGINEERING, INC. (Department of Energy) *($24,887,370 • Ends 2027-04-30)*
-- **2027-02-09** — LS TECHNOLOGIES LLC (Department of Transportation) *($24,861,149 • Ends 2027-02-09)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [GovCon Recompete & Federal Contract Intel](https://apify.com/gdz/govcon-recompete-award-monitor)
 
@@ -51,11 +51,11 @@ Use the full **Apify API / MCP / n8n Actors** below for historical amendment dif
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [US IP, Trademark & Patent Docket Monitor](https://apify.com/gdz/us-ip-trademark-patent-monitor)
 
 ## 5. Latest SEC Form 4 Insider Ownership Filings
-- **2026-12-15** — In Weiyee  (CIK 0002125808) *(Form 4 • Accession 0001493152-26-056754)*
-- **2026-12-15** — Yang Donghao  (CIK 0001501343) *(Form 4 • Accession 0001193125-26-496653)*
-- **2026-12-15** — Wang Yanjun  (CIK 0002113214) *(Form 4 • Accession 0001193125-26-496586)*
-- **2026-12-15** — Henderson Lisa Kimberly  (CIK 0002169747) *(Form 4 • Accession 0001104659-26-137109)*
-- **2026-12-15** — Ngan Edith Manling  (CIK 0002120004) *(Form 4 • Accession 0000950103-26-019241)*
+- **2026-12-15** — Lo John Hsing-Chien  (CIK 0002170123) *(Form 4 • Accession 0002170123-26-000009)*
+- **2026-12-15** — Ulrich Christian  (CIK 0002167276) *(Form 4 • Accession 0002167276-26-000004)*
+- **2026-12-15** — Delehant Michael J.  (CIK 0002167265) *(Form 4 • Accession 0002167265-26-000002)*
+- **2026-12-15** — Hussain Mohammad  (CIK 0002158436) *(Form 4 • Accession 0002158436-26-000004)*
+- **2026-12-15** — DiCiollo Anthony J  (CIK 0002157538) *(Form 4 • Accession 0002157538-26-000006)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [SEC Form 4 Insider Cluster Buy & Sell Monitor](https://apify.com/gdz/sec-form-4-insider-cluster-monitor)
 
