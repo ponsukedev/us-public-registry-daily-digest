@@ -4,114 +4,114 @@
     <title>Daily US Public-Registry Filings Digest</title>
     <link>https://apify.com/gdz</link>
     <description>Daily previews of SEC Form D raises, SEC 8-K events, GovCon recompetes, USPTO/USITC Section 337 IP notices, Form 4 filings, and openFDA updates.</description>
-    <lastBuildDate>Wed, 16 Dec 2026 22:08:32 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 18:54:54 +0000</lastBuildDate>
     <item>
-      <title>[SEC Form D Funding Diff &amp; Entity Monitor] SOVRA AI, Inc.  (CIK 0002170726)</title>
+      <title>[SEC Form D Funding Diff &amp; Entity Monitor] Belridge Photonics LP  (CIK 0002170928)</title>
       <link>https://apify.com/gdz/sec-form-d-funding-diff-monitor</link>
-      <description>2026-12-16 — Form D • Houston, TX. Full enriched JSON + AI brief available via Apify/MCP.</description>
-      <pubDate>Wed, 16 Dec 2026 22:08:32 +0000</pubDate>
+      <description>2026-12-17 — Form D • Minneapolis, MN. Full enriched JSON + AI brief available via Apify/MCP.</description>
+      <pubDate>Thu, 17 Dec 2026 18:54:54 +0000</pubDate>
     </item>
     <item>
-      <title>[SEC Form D Funding Diff &amp; Entity Monitor] Multifamily Reset Fund I, LLC  (CIK 0002170709)</title>
+      <title>[SEC Form D Funding Diff &amp; Entity Monitor] Alpaca Cardless SPV LLC  (CIK 0002170927)</title>
       <link>https://apify.com/gdz/sec-form-d-funding-diff-monitor</link>
-      <description>2026-12-16 — Form D • Palm Beach Gardens, FL. Full enriched JSON + AI brief available via Apify/MCP.</description>
-      <pubDate>Wed, 16 Dec 2026 22:08:32 +0000</pubDate>
+      <description>2026-12-17 — Form D • New York, NY. Full enriched JSON + AI brief available via Apify/MCP.</description>
+      <pubDate>Thu, 17 Dec 2026 18:54:54 +0000</pubDate>
     </item>
     <item>
-      <title>[SEC Form D Funding Diff &amp; Entity Monitor] Price Warrior Holdings, LP  (CIK 0002170676)</title>
+      <title>[SEC Form D Funding Diff &amp; Entity Monitor] BC360 FUND, LLC  (CIK 0002170926)</title>
       <link>https://apify.com/gdz/sec-form-d-funding-diff-monitor</link>
-      <description>2026-12-16 — Form D • Portsmouth, NH. Full enriched JSON + AI brief available via Apify/MCP.</description>
-      <pubDate>Wed, 16 Dec 2026 22:08:32 +0000</pubDate>
+      <description>2026-12-17 — Form D • Del Mar, CA. Full enriched JSON + AI brief available via Apify/MCP.</description>
+      <pubDate>Thu, 17 Dec 2026 18:54:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>[SEC 8-K Executive, M&amp;A &amp; Material Contract Monitor] Trump Media &amp; Technology Group Corp.  (DJT, DJTWW)  (CIK 0001849635)</title>
+      <link>https://apify.com/gdz/sec-8k-material-events-monitor</link>
+      <description>2026-12-17 — Items 2.01, 3.03, 5.01, 5.02, 5.03, 7.01, 9.01. Full enriched JSON + AI brief available via Apify/MCP.</description>
+      <pubDate>Thu, 17 Dec 2026 18:54:54 +0000</pubDate>
     </item>
     <item>
       <title>[SEC 8-K Executive, M&amp;A &amp; Material Contract Monitor] AMERICAN VANGUARD CORP  (AVD)  (CIK 0000005981)</title>
       <link>https://apify.com/gdz/sec-8k-material-events-monitor</link>
       <description>2026-12-14 — Items 5.02, 5.05, 9.01. Full enriched JSON + AI brief available via Apify/MCP.</description>
-      <pubDate>Wed, 16 Dec 2026 22:08:32 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 18:54:54 +0000</pubDate>
     </item>
     <item>
       <title>[SEC 8-K Executive, M&amp;A &amp; Material Contract Monitor] Somitos Corp.  (SMIO)  (CIK 0002074643)</title>
       <link>https://apify.com/gdz/sec-8k-material-events-monitor</link>
       <description>2026-12-14 — Items 5.02. Full enriched JSON + AI brief available via Apify/MCP.</description>
-      <pubDate>Wed, 16 Dec 2026 22:08:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>[SEC 8-K Executive, M&amp;A &amp; Material Contract Monitor] SYNOPSYS INC  (SNPS)  (CIK 0000883241)</title>
-      <link>https://apify.com/gdz/sec-8k-material-events-monitor</link>
-      <description>2026-12-14 — Items 5.02. Full enriched JSON + AI brief available via Apify/MCP.</description>
-      <pubDate>Wed, 16 Dec 2026 22:08:32 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 18:54:54 +0000</pubDate>
     </item>
     <item>
       <title>[GovCon Recompete &amp; Federal Contract Intel] KPMG LLP (Department of the Treasury)</title>
       <link>https://apify.com/gdz/govcon-recompete-award-monitor</link>
       <description>2027-02-15 — $24,974,096 • Ends 2027-02-15. Full enriched JSON + AI brief available via Apify/MCP.</description>
-      <pubDate>Wed, 16 Dec 2026 22:08:32 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 18:54:54 +0000</pubDate>
     </item>
     <item>
       <title>[GovCon Recompete &amp; Federal Contract Intel] MIAMI WIIPICA, LLC (Department of Homeland Security)</title>
       <link>https://apify.com/gdz/govcon-recompete-award-monitor</link>
       <description>2026-12-24 — $24,914,656 • Ends 2026-12-24. Full enriched JSON + AI brief available via Apify/MCP.</description>
-      <pubDate>Wed, 16 Dec 2026 22:08:32 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 18:54:54 +0000</pubDate>
     </item>
     <item>
       <title>[GovCon Recompete &amp; Federal Contract Intel] BOREALIS ENTERPRISES LLC (Department of Homeland Security)</title>
       <link>https://apify.com/gdz/govcon-recompete-award-monitor</link>
       <description>2027-04-23 — $24,907,592 • Ends 2027-04-23. Full enriched JSON + AI brief available via Apify/MCP.</description>
-      <pubDate>Wed, 16 Dec 2026 22:08:32 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 18:54:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>[US IP, Trademark &amp; Patent Docket Monitor] Certain Liquid Transfer Devices With an Integral Vial Adapter; Notice of a Commission Determination To Institu</title>
+      <link>https://apify.com/gdz/us-ip-trademark-patent-monitor</link>
+      <description>2026-12-17 — Notice. Full enriched JSON + AI brief available via Apify/MCP.</description>
+      <pubDate>Thu, 17 Dec 2026 18:54:54 +0000</pubDate>
     </item>
     <item>
       <title>[US IP, Trademark &amp; Patent Docket Monitor] Certain Bicycle Trainers and Components Thereof; Notice of a Commission Determination Not To Review an Initial</title>
       <link>https://apify.com/gdz/us-ip-trademark-patent-monitor</link>
       <description>2026-12-16 — Notice. Full enriched JSON + AI brief available via Apify/MCP.</description>
-      <pubDate>Wed, 16 Dec 2026 22:08:32 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 18:54:54 +0000</pubDate>
     </item>
     <item>
       <title>[US IP, Trademark &amp; Patent Docket Monitor] Certain Flash-Spun Nonwoven Materials and Products Containing Same; Notice of Final Determination Finding a Vi</title>
       <link>https://apify.com/gdz/us-ip-trademark-patent-monitor</link>
       <description>2026-12-15 — Notice. Full enriched JSON + AI brief available via Apify/MCP.</description>
-      <pubDate>Wed, 16 Dec 2026 22:08:32 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 18:54:54 +0000</pubDate>
     </item>
     <item>
-      <title>[US IP, Trademark &amp; Patent Docket Monitor] Certain Glass Substrates for Liquid Crystal Displays, Products Containing the Same, and Methods for Manufactur</title>
-      <link>https://apify.com/gdz/us-ip-trademark-patent-monitor</link>
-      <description>2026-12-14 — Notice. Full enriched JSON + AI brief available via Apify/MCP.</description>
-      <pubDate>Wed, 16 Dec 2026 22:08:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>[SEC Form 4 Insider Cluster Buy &amp; Sell Monitor] Elliott Kristi  (CIK 0002170321)</title>
+      <title>[SEC Form 4 Insider Cluster Buy &amp; Sell Monitor] Dufour Jean Frederic  (CIK 0002159683)</title>
       <link>https://apify.com/gdz/sec-form-4-insider-cluster-monitor</link>
-      <description>2026-12-16 — Form 4 • Accession 0002170321-26-000004. Full enriched JSON + AI brief available via Apify/MCP.</description>
-      <pubDate>Wed, 16 Dec 2026 22:08:32 +0000</pubDate>
+      <description>2026-12-17 — Form 4 • Accession 0002159683-26-000009. Full enriched JSON + AI brief available via Apify/MCP.</description>
+      <pubDate>Thu, 17 Dec 2026 18:54:54 +0000</pubDate>
     </item>
     <item>
-      <title>[SEC Form 4 Insider Cluster Buy &amp; Sell Monitor] Cohen Andrew Phillip  (CIK 0002159441)</title>
+      <title>[SEC Form 4 Insider Cluster Buy &amp; Sell Monitor] Hoffman Grant  (CIK 0002141720)</title>
       <link>https://apify.com/gdz/sec-form-4-insider-cluster-monitor</link>
-      <description>2026-12-16 — Form 4 • Accession 0002159441-26-000007. Full enriched JSON + AI brief available via Apify/MCP.</description>
-      <pubDate>Wed, 16 Dec 2026 22:08:32 +0000</pubDate>
+      <description>2026-12-17 — Form 4 • Accession 0002141720-26-000004. Full enriched JSON + AI brief available via Apify/MCP.</description>
+      <pubDate>Thu, 17 Dec 2026 18:54:54 +0000</pubDate>
     </item>
     <item>
-      <title>[SEC Form 4 Insider Cluster Buy &amp; Sell Monitor] Brenner Eric D.  (CIK 0002136316)</title>
+      <title>[SEC Form 4 Insider Cluster Buy &amp; Sell Monitor] Shechter Guy  (CIK 0002136935)</title>
       <link>https://apify.com/gdz/sec-form-4-insider-cluster-monitor</link>
-      <description>2026-12-16 — Form 4 • Accession 0002136316-26-000007. Full enriched JSON + AI brief available via Apify/MCP.</description>
-      <pubDate>Wed, 16 Dec 2026 22:08:32 +0000</pubDate>
+      <description>2026-12-17 — Form 4 • Accession 0002136935-26-000010. Full enriched JSON + AI brief available via Apify/MCP.</description>
+      <pubDate>Thu, 17 Dec 2026 18:54:54 +0000</pubDate>
     </item>
     <item>
       <title>[FDA Recalls, Drug Shortages &amp; 510(k) Monitor] Evaric Pharmaceuticals Inc. — Pantoprazole Sodium Delayed Release Tablets, USP, 40 mg, 1000-count bottle, Rx o</title>
       <link>https://apify.com/gdz/fda-recalls-shortages-510k-monitor</link>
       <description>2026-12-09 — Class II • Ongoing. Full enriched JSON + AI brief available via Apify/MCP.</description>
-      <pubDate>Wed, 16 Dec 2026 22:08:32 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 18:54:54 +0000</pubDate>
     </item>
     <item>
       <title>[FDA Recalls, Drug Shortages &amp; 510(k) Monitor] GLENMARK PHARMACEUTICALS INC — Phytonadione Injectable Emulsion, USP, 10 mg/mL, 25 x 1 Single-Dose Ampuls, Rx o</title>
       <link>https://apify.com/gdz/fda-recalls-shortages-510k-monitor</link>
       <description>2026-12-09 — Not Yet Classified • Ongoing. Full enriched JSON + AI brief available via Apify/MCP.</description>
-      <pubDate>Wed, 16 Dec 2026 22:08:32 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 18:54:54 +0000</pubDate>
     </item>
     <item>
       <title>[FDA Recalls, Drug Shortages &amp; 510(k) Monitor] Game Changer Products, LLC — 10 Day Forecast, 3200mg per capsule, Dietary Supplement, packaged in cards of 1 </title>
       <link>https://apify.com/gdz/fda-recalls-shortages-510k-monitor</link>
       <description>2026-12-09 — Class I • Ongoing. Full enriched JSON + AI brief available via Apify/MCP.</description>
-      <pubDate>Wed, 16 Dec 2026 22:08:32 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 18:54:54 +0000</pubDate>
     </item>
   </channel>
 </rss>
