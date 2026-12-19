@@ -1,4 +1,4 @@
-# Daily US Public-Registry Filings Digest (2026-12-18)
+# Daily US Public-Registry Filings Digest (2026-12-19)
 
 Automated daily preview of live **SEC Form D private raises**, **SEC 8-K corporate events**, **USASpending GovCon recompete contracts**, **USPTO/USITC Section 337 IP notices**, **SEC Form 4 insider filings**, and **openFDA recalls & shortages**.
 
@@ -15,11 +15,11 @@ Use the full **Apify API / MCP / n8n Actors** below for historical amendment dif
 | **FDA Recalls, Drug Shortages & 510(k) Monitor** | `gdz/fda-recalls-shortages-510k-monitor` | [Open on Apify Store](https://apify.com/gdz/fda-recalls-shortages-510k-monitor) |
 
 ## 1. Latest SEC Form D / D/A Private Capital Raises
-- **2026-12-18** — UG FTW Highline LP  (CIK 0002171184) *(Form D • Houston, TX)*
-- **2026-12-18** — Sands Capital Global Innovation Fund IV Opportunities, L.P. - Series 1  (CIK 0002171160) *(Form D • Arlington, VA)*
-- **2026-12-18** — ROOSTR INC  (CIK 0002171155) *(Form D • Wilmington, DE)*
-- **2026-12-18** — Sands Capital Global Innovation Fund IV Opportunities, L.P. - Series 2  (CIK 0002171120) *(Form D • Arlington, VA)*
-- **2026-12-18** — Maine Hospitality Collective LLC  (CIK 0002171113) *(Form D • Salem, NH)*
+- **2026-12-18** — Averion Analytics Inc.  (CIK 0002171245) *(Form D • Chicago, IL)*
+- **2026-12-18** — CANAM SOUTHEAST EB-5 LENDER, LP I  (CIK 0002171240) *(Form D • New York, NY)*
+- **2026-12-18** — Paragility, Inc.  (CIK 0002171203) *(Form D • Chicago, IL)*
+- **2026-12-18** — Independent Access Partners Jet-0 SPV, LLC  (CIK 0002171201) *(Form D • Hunt Valley, MD)*
+- **2026-12-18** — OmniBus, Inc.  (CIK 0002171187) *(Form D • Starkville, MS)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [SEC Form D Funding Diff & Entity Monitor](https://apify.com/gdz/sec-form-d-funding-diff-monitor)
 
@@ -27,8 +27,8 @@ Use the full **Apify API / MCP / n8n Actors** below for historical amendment dif
 - **2026-12-17** — TELEPHONE & DATA SYSTEMS INC /DE/  (TDS, TDS-PU, TDS-PV)  (CIK 0001051512) *(Items 5.02, 9.01)*
 - **2026-12-17** — Trump Media & Technology Group Corp.  (DJT, DJTWW)  (CIK 0001849635) *(Items 2.01, 3.03, 5.01, 5.02, 5.03, 7.01, 9.01)*
 - **2026-12-18** — MARKETAXESS HOLDINGS INC  (MKTX)  (CIK 0001278021) *(Items 1.02, 2.01, 3.01, 3.03, 5.01, 5.02, 5.03, 8.01, 9.01)*
+- **2026-12-18** — GEE Group Inc.  (JOB)  (CIK 0000040570) *(Items 5.02, 9.01)*
 - **2026-12-17** — POWER INTEGRATIONS INC  (POWI)  (CIK 0000833640) *(Items 5.02, 9.01)*
-- **2026-12-17** — COPT DEFENSE PROPERTIES  (CDP)  (CIK 0000860546) *(Items 5.02, 7.01, 9.01)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [SEC 8-K Executive, M&A & Material Contract Monitor](https://apify.com/gdz/sec-8k-material-events-monitor)
 
@@ -42,20 +42,20 @@ Use the full **Apify API / MCP / n8n Actors** below for historical amendment dif
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [GovCon Recompete & Federal Contract Intel](https://apify.com/gdz/govcon-recompete-award-monitor)
 
 ## 4. Latest USPTO & USITC Section 337 IP Notices
+- **2026-12-21** — Certain Wireless Communication Devices and Components Thereof; Notice of a Commission Determination to Review  *(Notice)*
+- **2026-12-21** — Certain Mammography Systems With Focal Spot Compensation Technology and Components Thereof, Including X-Ray Tu *(Notice)*
 - **2026-12-18** — Certain Handheld Three Dimensional (“3D”) Drawing Devices; Notice of Institution of Investigation *(Notice)*
 - **2026-12-18** — Certain Organ Preservation Systems and Components Thereof; Notice of Institution of Investigation *(Notice)*
 - **2026-12-17** — Certain Liquid Transfer Devices With an Integral Vial Adapter; Notice of a Commission Determination To Institu *(Notice)*
-- **2026-12-16** — Certain Bicycle Trainers and Components Thereof; Notice of a Commission Determination Not To Review an Initial *(Notice)*
-- **2026-12-15** — Certain Flash-Spun Nonwoven Materials and Products Containing Same; Notice of Final Determination Finding a Vi *(Notice)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [US IP, Trademark & Patent Docket Monitor](https://apify.com/gdz/us-ip-trademark-patent-monitor)
 
 ## 5. Latest SEC Form 4 Insider Ownership Filings
+- **2026-12-18** — Benchikh Soraya Zoueihed  (CIK 0002168633) *(Form 4 • Accession 0002168633-26-000007)*
 - **2026-12-18** — Armstrong Jason J.  (CIK 0002156859) *(Form 4 • Accession 0002156859-26-000006)*
+- **2026-12-18** — Jenks Trisha Esakoff  (CIK 0002156034) *(Form 4 • Accession 0002156034-26-000009)*
+- **2026-12-18** — Block-Ewart Jessica Ann  (CIK 0002153756) *(Form 4 • Accession 0002153756-26-000004)*
 - **2026-12-18** — Gotbaum Alessandra Schaer  (CIK 0002153518) *(Form 4 • Accession 0002153518-26-000002)*
-- **2026-12-18** — Frabotta Bartolomeo A.  (CIK 0002138285) *(Form 4 • Accession 0002138285-26-000006)*
-- **2026-12-18** — Sousa Mauad Bruno  (CIK 0002117905) *(Form 4 • Accession 0002117905-26-000066)*
-- **2026-12-18** — Weir Daniel F  (CIK 0001936663) *(Form 4 • Accession 0001936663-26-000014)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [SEC Form 4 Insider Cluster Buy & Sell Monitor](https://apify.com/gdz/sec-form-4-insider-cluster-monitor)
 
