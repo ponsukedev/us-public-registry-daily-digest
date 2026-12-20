@@ -1,4 +1,4 @@
-# Daily US Public-Registry Filings Digest (2026-12-19)
+# Daily US Public-Registry Filings Digest (2026-12-20)
 
 Automated daily preview of live **SEC Form D private raises**, **SEC 8-K corporate events**, **USASpending GovCon recompete contracts**, **USPTO/USITC Section 337 IP notices**, **SEC Form 4 insider filings**, and **openFDA recalls & shortages**.
 
