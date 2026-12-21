@@ -1,4 +1,4 @@
-# Daily US Public-Registry Filings Digest (2026-12-20)
+# Daily US Public-Registry Filings Digest (2026-12-21)
 
 Automated daily preview of live **SEC Form D private raises**, **SEC 8-K corporate events**, **USASpending GovCon recompete contracts**, **USPTO/USITC Section 337 IP notices**, **SEC Form 4 insider filings**, and **openFDA recalls & shortages**.
 
@@ -15,20 +15,20 @@ Use the full **Apify API / MCP / n8n Actors** below for historical amendment dif
 | **FDA Recalls, Drug Shortages & 510(k) Monitor** | `gdz/fda-recalls-shortages-510k-monitor` | [Open on Apify Store](https://apify.com/gdz/fda-recalls-shortages-510k-monitor) |
 
 ## 1. Latest SEC Form D / D/A Private Capital Raises
-- **2026-12-18** — Averion Analytics Inc.  (CIK 0002171245) *(Form D • Chicago, IL)*
-- **2026-12-18** — CANAM SOUTHEAST EB-5 LENDER, LP I  (CIK 0002171240) *(Form D • New York, NY)*
-- **2026-12-18** — Paragility, Inc.  (CIK 0002171203) *(Form D • Chicago, IL)*
-- **2026-12-18** — Independent Access Partners Jet-0 SPV, LLC  (CIK 0002171201) *(Form D • Hunt Valley, MD)*
-- **2026-12-18** — OmniBus, Inc.  (CIK 0002171187) *(Form D • Starkville, MS)*
+- **2026-12-21** — Polis MedTech Ventures LLC - Series 6  (CIK 0002171378) *(Form D • Dover, DE)*
+- **2026-12-21** — PSSF I Seattle Side Car, LLC  (CIK 0002171374) *(Form D • Atlanta, GA)*
+- **2026-12-21** — Pathway RMS Holdings, LP  (CIK 0002171373) *(Form D • New York, NY)*
+- **2026-12-21** — Hammad LLC  (CIK 0002171332) *(Form D • Boston, MA)*
+- **2026-12-21** — Corvus Corax Inc.  (CIK 0002171326) *(Form D • Claymont, DE)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [SEC Form D Funding Diff & Entity Monitor](https://apify.com/gdz/sec-form-d-funding-diff-monitor)
 
 ## 2. Latest SEC 8-K Executive & Material Corporate Events
-- **2026-12-17** — TELEPHONE & DATA SYSTEMS INC /DE/  (TDS, TDS-PU, TDS-PV)  (CIK 0001051512) *(Items 5.02, 9.01)*
-- **2026-12-17** — Trump Media & Technology Group Corp.  (DJT, DJTWW)  (CIK 0001849635) *(Items 2.01, 3.03, 5.01, 5.02, 5.03, 7.01, 9.01)*
+- **2026-12-21** — COMTECH TELECOMMUNICATIONS CORP /DE/  (CMTL)  (CIK 0000023197) *(Items 5.02)*
 - **2026-12-18** — MARKETAXESS HOLDINGS INC  (MKTX)  (CIK 0001278021) *(Items 1.02, 2.01, 3.01, 3.03, 5.01, 5.02, 5.03, 8.01, 9.01)*
+- **2026-12-21** — Figure Technology Solutions, Inc.  (FGRS, FIGR)  (CIK 0002064124) *(Items 5.02, 7.01, 9.01)*
 - **2026-12-18** — GEE Group Inc.  (JOB)  (CIK 0000040570) *(Items 5.02, 9.01)*
-- **2026-12-17** — POWER INTEGRATIONS INC  (POWI)  (CIK 0000833640) *(Items 5.02, 9.01)*
+- **2026-12-21** — SS Innovations International, Inc.  (SSII)  (CIK 0001676163) *(Items 3.02, 5.02)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [SEC 8-K Executive, M&A & Material Contract Monitor](https://apify.com/gdz/sec-8k-material-events-monitor)
 
@@ -51,20 +51,20 @@ Use the full **Apify API / MCP / n8n Actors** below for historical amendment dif
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [US IP, Trademark & Patent Docket Monitor](https://apify.com/gdz/us-ip-trademark-patent-monitor)
 
 ## 5. Latest SEC Form 4 Insider Ownership Filings
-- **2026-12-18** — Benchikh Soraya Zoueihed  (CIK 0002168633) *(Form 4 • Accession 0002168633-26-000007)*
-- **2026-12-18** — Armstrong Jason J.  (CIK 0002156859) *(Form 4 • Accession 0002156859-26-000006)*
-- **2026-12-18** — Jenks Trisha Esakoff  (CIK 0002156034) *(Form 4 • Accession 0002156034-26-000009)*
-- **2026-12-18** — Block-Ewart Jessica Ann  (CIK 0002153756) *(Form 4 • Accession 0002153756-26-000004)*
-- **2026-12-18** — Gotbaum Alessandra Schaer  (CIK 0002153518) *(Form 4 • Accession 0002153518-26-000002)*
+- **2026-12-21** — Ibbotson Mark R.  (CIK 0002154844) *(Form 4 • Accession 0002154844-26-000006)*
+- **2026-12-21** — Faust Nathan T.  (CIK 0002151717) *(Form 4 • Accession 0002151717-26-000004)*
+- **2026-12-21** — Truban Erica N.  (CIK 0002150557) *(Form 4 • Accession 0002150557-26-000004)*
+- **2026-12-21** — Thauberger Matthew  (CIK 0002148161) *(Form 4 • Accession 0002148161-26-000019)*
+- **2026-12-21** — Narayanadas Vivek  (CIK 0002146790) *(Form 4 • Accession 0002146790-26-000041)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [SEC Form 4 Insider Cluster Buy & Sell Monitor](https://apify.com/gdz/sec-form-4-insider-cluster-monitor)
 
 ## 6. Latest FDA Recalls, Drug Shortages & 510(k) Clearances
-- **2026-12-09** — Evaric Pharmaceuticals Inc. — Pantoprazole Sodium Delayed Release Tablets, USP, 40 mg, 1000-count bottle, Rx o *(Class II • Ongoing)*
-- **2026-12-09** — GLENMARK PHARMACEUTICALS INC — Phytonadione Injectable Emulsion, USP, 10 mg/mL, 25 x 1 Single-Dose Ampuls, Rx o *(Not Yet Classified • Ongoing)*
-- **2026-12-09** — Game Changer Products, LLC — 10 Day Forecast, 3200mg per capsule, Dietary Supplement, packaged in cards of 1  *(Class I • Ongoing)*
-- **2026-12-02** — Breckenridge Pharmaceutical, Inc. — Propranolol Hydrochloride, 60 mg, Extended-Release Capsules, USP, 100-count bott *(Class II • Ongoing)*
-- **2026-12-02** — American Health Packaging — Oxycodone Hydrochloride Tablets, USP, 5 mg, 100 Tablets per carton (10 x 10 unit *(Class II • Ongoing)*
+- **2026-12-16** — EPM Packaging, Inc. — Cefdinir 300MG, capsules, 20-count bottle (NDC 67296-1216-2), Rx only, Manufactu *(Class II • Ongoing)*
+- **2026-12-16** — EPM Packaging, Inc. — Cefdinir, 300 mg capsules, 20 count, Rx only, Manufactured by: Alkem Laboratorie *(Class II • Ongoing)*
+- **2026-12-16** — EPM Packaging, Inc. — Cefadroxil, 500 mg capsules, 14 count bottle, Rx only, Manufactured By: Teva Pha *(Class II • Ongoing)*
+- **2026-12-16** — EPM Packaging, Inc. — Cefuroxime Axetil 500 mg, 14 tablets, Rx only, Mfg: Alkem Laboratories Ltd, Indi *(Class II • Ongoing)*
+- **2026-12-16** — EPM Packaging, Inc. — Cefadroxil, 500 mg capsules, 20 count bottle, Rx only, Manufactured By: Lupin Li *(Class II • Ongoing)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [FDA Recalls, Drug Shortages & 510(k) Monitor](https://apify.com/gdz/fda-recalls-shortages-510k-monitor)
 
