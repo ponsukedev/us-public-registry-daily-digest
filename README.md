@@ -1,4 +1,4 @@
-# Daily US Public-Registry Filings Digest (2026-12-23)
+# Daily US Public-Registry Filings Digest (2026-12-24)
 
 Automated daily preview of live **SEC Form D private raises**, **SEC 8-K corporate events**, **USASpending GovCon recompete contracts**, **USPTO/USITC Section 337 IP notices**, **SEC Form 4 insider filings**, and **openFDA recalls & shortages**.
 
@@ -15,15 +15,20 @@ Use the full **Apify API / MCP / n8n Actors** below for historical amendment dif
 | **FDA Recalls, Drug Shortages & 510(k) Monitor** | `gdz/fda-recalls-shortages-510k-monitor` | [Open on Apify Store](https://apify.com/gdz/fda-recalls-shortages-510k-monitor) |
 
 ## 1. Latest SEC Form D / D/A Private Capital Raises
+- **2026-12-23** — CFPE Mosaic SPV, L.P.  (CIK 0002172076) *(Form D • Norwalk, CT)*
+- **2026-12-23** — Henosis Technologies LLC  (CIK 0002172039) *(Form D • Grand Prairie, TX)*
+- **2026-12-23** — Go Vitalize Inc.  (CIK 0002171993) *(Form D • Wilmington, DE)*
+- **2026-12-23** — Wise Sovereign Technologies LLC  (CIK 0002171946) *(Form D • Longview, TX)*
 - **2026-12-23** — 608 Azalea, LLC  (CIK 0002171927) *(Form D • Prosper, TX)*
-- **2026-12-23** — Cole West Development, LLC  (CIK 0002171800) *(Form D • Centerville, UT)*
-- **2026-12-23** — Thetic, Inc.  (CIK 0002171782) *(Form D • Warminster, PA)*
-- **2026-12-23** — Buddy's Holdings LLC  (CIK 0002171764) *(Form D • Lake Ozark, MO)*
-- **2026-12-23** — CW Regent Street QOF, LLC  (CIK 0002171747) *(Form D • Centerville, UT)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [SEC Form D Funding Diff & Entity Monitor](https://apify.com/gdz/sec-form-d-funding-diff-monitor)
 
 ## 2. Latest SEC 8-K Executive & Material Corporate Events
+- **2026-12-21** — COMTECH TELECOMMUNICATIONS CORP /DE/  (CMTL)  (CIK 0000023197) *(Items 5.02)*
+- **2026-12-23** — Satellogic Inc.  (SATL, SATLW)  (CIK 0001874315) *(Items 5.02, 7.01, 9.01)*
+- **2026-12-21** — Figure Technology Solutions, Inc.  (FGRS, FIGR)  (CIK 0002064124) *(Items 5.02, 7.01, 9.01)*
+- **2026-12-21** — SS Innovations International, Inc.  (SSII)  (CIK 0001676163) *(Items 3.02, 5.02)*
+- **2026-12-22** — Ryerson Holding Corp  (RYZ)  (CIK 0001481582) *(Items 5.02, 7.01, 9.01)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [SEC 8-K Executive, M&A & Material Contract Monitor](https://apify.com/gdz/sec-8k-material-events-monitor)
 
@@ -37,20 +42,20 @@ Use the full **Apify API / MCP / n8n Actors** below for historical amendment dif
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [GovCon Recompete & Federal Contract Intel](https://apify.com/gdz/govcon-recompete-award-monitor)
 
 ## 4. Latest USPTO & USITC Section 337 IP Notices
+- **2026-12-28** — Certain Beverage Brewing Products and Components Thereof; Notice of Commission Determination Not To Review an  *(Notice)*
 - **2026-12-23** — Certain Storage Containers and Toolboxes, Organizers, Component Boxes, and Coolers; Notice of a Commission Det *(Notice)*
 - **2026-12-23** — Certain Athletic Footwear; Notice of Institution of Investigation *(Notice)*
 - **2026-12-21** — Certain Wireless Communication Devices and Components Thereof; Notice of a Commission Determination to Review  *(Notice)*
 - **2026-12-21** — Certain Mammography Systems With Focal Spot Compensation Technology and Components Thereof, Including X-Ray Tu *(Notice)*
-- **2026-12-18** — Certain Handheld Three Dimensional (“3D”) Drawing Devices; Notice of Institution of Investigation *(Notice)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [US IP, Trademark & Patent Docket Monitor](https://apify.com/gdz/us-ip-trademark-patent-monitor)
 
 ## 5. Latest SEC Form 4 Insider Ownership Filings
+- **2026-12-23** — Winn Denise Andrea  (CIK 0002169876) *(Form 4 • Accession 0002169876-26-000004)*
+- **2026-12-23** — Oshana Robert  (CIK 0002169531) *(Form 4 • Accession 0002169531-26-000002)*
+- **2026-12-23** — Powell Deborah Williams  (CIK 0002169442) *(Form 4 • Accession 0002169442-26-000004)*
 - **2026-12-23** — Jeanine M. Carson Living Trust  (CIK 0002165232) *(Form 4 • Accession 0002162082-26-000010)*
-- **2026-12-23** — Sousa Mauad Bruno  (CIK 0002117905) *(Form 4 • Accession 0002117905-26-000067)*
-- **2026-12-23** — WANG HSIANG CHIH  (CIK 0002114118) *(Form 4 • Accession 0002114118-26-000002)*
-- **2026-12-23** — Erel Tami  (CIK 0002081586) *(Form 4 • Accession 0001976408-26-001068)*
-- **2026-12-23** — Wollney Scott D  (CIK 0001544008) *(Form 4 • Accession 0001829126-26-013755)*
+- **2026-12-23** — Leaf Jonathan  (CIK 0002157824) *(Form 4 • Accession 0002157824-26-000003)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [SEC Form 4 Insider Cluster Buy & Sell Monitor](https://apify.com/gdz/sec-form-4-insider-cluster-monitor)
 
