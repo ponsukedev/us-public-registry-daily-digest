@@ -1,4 +1,4 @@
-# Daily US Public-Registry Filings Digest (2026-12-25)
+# Daily US Public-Registry Filings Digest (2026-12-26)
 
 Automated daily preview of live **SEC Form D private raises**, **SEC 8-K corporate events**, **USASpending GovCon recompete contracts**, **USPTO/USITC Section 337 IP notices**, **SEC Form 4 insider filings**, and **openFDA recalls & shortages**.
 
@@ -25,10 +25,10 @@ Use the full **Apify API / MCP / n8n Actors** below for historical amendment dif
 
 ## 2. Latest SEC 8-K Executive & Material Corporate Events
 - **2026-12-23** — Satellogic Inc.  (SATL, SATLW)  (CIK 0001874315) *(Items 5.02, 7.01, 9.01)*
-- **2026-12-22** — Ryerson Holding Corp  (RYZ)  (CIK 0001481582) *(Items 5.02, 7.01, 9.01)*
-- **2026-12-22** — ENvue Medical, Inc.  (FEED)  (CIK 0001326706) *(Items 5.02, 9.01)*
 - **2026-12-23** — Tamboran Resources Corp  (TBN, TBNRL)  (CIK 0001997652) *(Items 5.02, 7.01, 9.01)*
-- **2026-12-22** — SOLESENCE, INC.  (SLSN)  (CIK 0000883107) *(Items 3.01, 5.02, 5.07, 9.01)*
+- **2026-12-23** — Ivanhoe Electric Inc.  (IE)  (CIK 0001879016) *(Items 5.02, 7.01, 8.01, 9.01)*
+- **2026-12-23** — Minerva Gold Inc.  (MINR)  (CIK 0001854816) *(Items 1.02, 5.01, 5.02, 9.01)*
+- **2026-12-23** — FLOWERS FOODS INC  (FLO)  (CIK 0001128928) *(Items 1.01, 2.03, 7.01, 9.01)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [SEC 8-K Executive, M&A & Material Contract Monitor](https://apify.com/gdz/sec-8k-material-events-monitor)
 
