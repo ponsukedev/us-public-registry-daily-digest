@@ -1,4 +1,4 @@
-# Daily US Public-Registry Filings Digest (2026-12-26)
+# Daily US Public-Registry Filings Digest (2026-12-27)
 
 Automated daily preview of live **SEC Form D private raises**, **SEC 8-K corporate events**, **USASpending GovCon recompete contracts**, **USPTO/USITC Section 337 IP notices**, **SEC Form 4 insider filings**, and **openFDA recalls & shortages**.
 
@@ -15,20 +15,10 @@ Use the full **Apify API / MCP / n8n Actors** below for historical amendment dif
 | **FDA Recalls, Drug Shortages & 510(k) Monitor** | `gdz/fda-recalls-shortages-510k-monitor` | [Open on Apify Store](https://apify.com/gdz/fda-recalls-shortages-510k-monitor) |
 
 ## 1. Latest SEC Form D / D/A Private Capital Raises
-- **2026-12-23** — CFPE Mosaic SPV, L.P.  (CIK 0002172076) *(Form D • Norwalk, CT)*
-- **2026-12-23** — Henosis Technologies LLC  (CIK 0002172039) *(Form D • Grand Prairie, TX)*
-- **2026-12-23** — Go Vitalize Inc.  (CIK 0002171993) *(Form D • Wilmington, DE)*
-- **2026-12-23** — Wise Sovereign Technologies LLC  (CIK 0002171946) *(Form D • Longview, TX)*
-- **2026-12-23** — 608 Azalea, LLC  (CIK 0002171927) *(Form D • Prosper, TX)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [SEC Form D Funding Diff & Entity Monitor](https://apify.com/gdz/sec-form-d-funding-diff-monitor)
 
 ## 2. Latest SEC 8-K Executive & Material Corporate Events
-- **2026-12-23** — Satellogic Inc.  (SATL, SATLW)  (CIK 0001874315) *(Items 5.02, 7.01, 9.01)*
-- **2026-12-23** — Tamboran Resources Corp  (TBN, TBNRL)  (CIK 0001997652) *(Items 5.02, 7.01, 9.01)*
-- **2026-12-23** — Ivanhoe Electric Inc.  (IE)  (CIK 0001879016) *(Items 5.02, 7.01, 8.01, 9.01)*
-- **2026-12-23** — Minerva Gold Inc.  (MINR)  (CIK 0001854816) *(Items 1.02, 5.01, 5.02, 9.01)*
-- **2026-12-23** — FLOWERS FOODS INC  (FLO)  (CIK 0001128928) *(Items 1.01, 2.03, 7.01, 9.01)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [SEC 8-K Executive, M&A & Material Contract Monitor](https://apify.com/gdz/sec-8k-material-events-monitor)
 
@@ -51,11 +41,6 @@ Use the full **Apify API / MCP / n8n Actors** below for historical amendment dif
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [US IP, Trademark & Patent Docket Monitor](https://apify.com/gdz/us-ip-trademark-patent-monitor)
 
 ## 5. Latest SEC Form 4 Insider Ownership Filings
-- **2026-12-23** — Winn Denise Andrea  (CIK 0002169876) *(Form 4 • Accession 0002169876-26-000004)*
-- **2026-12-23** — Oshana Robert  (CIK 0002169531) *(Form 4 • Accession 0002169531-26-000002)*
-- **2026-12-23** — Powell Deborah Williams  (CIK 0002169442) *(Form 4 • Accession 0002169442-26-000004)*
-- **2026-12-23** — Jeanine M. Carson Living Trust  (CIK 0002165232) *(Form 4 • Accession 0002162082-26-000010)*
-- **2026-12-23** — Leaf Jonathan  (CIK 0002157824) *(Form 4 • Accession 0002157824-26-000003)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [SEC Form 4 Insider Cluster Buy & Sell Monitor](https://apify.com/gdz/sec-form-4-insider-cluster-monitor)
 
