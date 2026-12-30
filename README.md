@@ -1,4 +1,4 @@
-# Daily US Public-Registry Filings Digest (2026-12-29)
+# Daily US Public-Registry Filings Digest (2026-12-30)
 
 Automated daily preview of live **SEC Form D private raises**, **SEC 8-K corporate events**, **USASpending GovCon recompete contracts**, **USPTO/USITC Section 337 IP notices**, **SEC Form 4 insider filings**, and **openFDA recalls & shortages**.
 
@@ -15,20 +15,20 @@ Use the full **Apify API / MCP / n8n Actors** below for historical amendment dif
 | **FDA Recalls, Drug Shortages & 510(k) Monitor** | `gdz/fda-recalls-shortages-510k-monitor` | [Open on Apify Store](https://apify.com/gdz/fda-recalls-shortages-510k-monitor) |
 
 ## 1. Latest SEC Form D / D/A Private Capital Raises
-- **2026-12-29** — Long Angle Investments LLC - TPG TAD III Domestic 2026  (CIK 0002172454) *(Form D • Dover, DE)*
-- **2026-12-29** — Long Angle Investments LLC - TPG TAD III Blocker 2026  (CIK 0002172453) *(Form D • Dover, DE)*
-- **2026-12-29** — Long Angle Investments LLC - Alpine Flagship X Heroes 2026 Blocker  (CIK 0002172449) *(Form D • Dover, DE)*
-- **2026-12-29** — 1510 North First LP  (CIK 0002172423) *(Form D • San Jose, CA)*
-- **2026-12-29** — 175 Main Street Investors, LLC  (CIK 0002172376) *(Form D • Rome, GA)*
+- **2026-12-30** — Peakline Real Estate Rural QOZ Fund IV, L.P.  (CIK 0002172785) *(Form D • Chicago, IL)*
+- **2026-12-30** — WWP Member LLC  (CIK 0002172722) *(Form D • New York, NY)*
+- **2026-12-30** — Ethos Medical, Inc.  (CIK 0002172716) *(Form D • Atlanta, GA)*
+- **2026-12-30** — MP-Pixel Co-Invest LLC  (CIK 0002172687) *(Form D • Beverly Hills, CA)*
+- **2026-12-30** — Advest REIT Fund LLC  (CIK 0002172656) *(Form D • Newton, PA)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [SEC Form D Funding Diff & Entity Monitor](https://apify.com/gdz/sec-form-d-funding-diff-monitor)
 
 ## 2. Latest SEC 8-K Executive & Material Corporate Events
-- **2026-12-28** — Sanara MedTech Inc.  (SMTI)  (CIK 0000714256) *(Items 1.02, 2.01, 3.01, 3.03, 5.01, 5.02, 5.03, 9.01)*
-- **2026-12-28** — Lunai Bioworks Inc.  (CIK 0001527728) *(Items 5.02, 7.01, 9.01)*
-- **2026-12-28** — Dror Ortho-Design, Inc.  (DROR)  (CIK 0001282980) *(Items 5.02)*
-- **2026-12-28** — NOMAD POWER SOLUTIONS, INC.  (NMAD)  (CIK 0001335105) *(Items 5.02, 5.07, 9.01)*
-- **2026-12-28** — IRONWOOD PHARMACEUTICALS INC  (IRWD)  (CIK 0001446847) *(Items 5.02)*
+- **2026-12-28** — Maison Solutions Inc.  (MSS)  (CIK 0001892292) *(Items 3.01, 5.02, 9.01)*
+- **2026-12-30** — Adapti, Inc.  (CIK 0001420924) *(Items 1.01, 3.02, 5.02, 9.01)*
+- **2026-12-28** — BLACKBERRY Ltd  (BB)  (CIK 0001070235) *(Items 5.02, 9.01)*
+- **2026-12-30** — FUELCELL ENERGY INC  (FCEL, FCELB)  (CIK 0000886128) *(Items 5.02, 9.01)*
+- **2026-12-29** — BioNexus Gene Lab Corp  (BGLC)  (CIK 0001737523) *(Items 5.02, 5.07, 9.01)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [SEC 8-K Executive, M&A & Material Contract Monitor](https://apify.com/gdz/sec-8k-material-events-monitor)
 
@@ -42,20 +42,20 @@ Use the full **Apify API / MCP / n8n Actors** below for historical amendment dif
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [GovCon Recompete & Federal Contract Intel](https://apify.com/gdz/govcon-recompete-award-monitor)
 
 ## 4. Latest USPTO & USITC Section 337 IP Notices
+- **2026-12-30** — Certain Vaporizer Devices, Cartridges Used Therewith, and Components Thereof II; Notice of Request for Submiss *(Notice)*
 - **2026-12-28** — Certain Beverage Brewing Products and Components Thereof; Notice of Commission Determination Not To Review an  *(Notice)*
 - **2026-12-23** — Certain Storage Containers and Toolboxes, Organizers, Component Boxes, and Coolers; Notice of a Commission Det *(Notice)*
 - **2026-12-23** — Certain Athletic Footwear; Notice of Institution of Investigation *(Notice)*
 - **2026-12-21** — Certain Wireless Communication Devices and Components Thereof; Notice of a Commission Determination to Review  *(Notice)*
-- **2026-12-21** — Certain Mammography Systems With Focal Spot Compensation Technology and Components Thereof, Including X-Ray Tu *(Notice)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [US IP, Trademark & Patent Docket Monitor](https://apify.com/gdz/us-ip-trademark-patent-monitor)
 
 ## 5. Latest SEC Form 4 Insider Ownership Filings
-- **2026-12-29** — WANG CHUN KAI  (CIK 0002109337) *(Form 4 • Accession 0002109337-26-000027)*
-- **2026-12-29** — Truex Melinda Jo  (CIK 0002070264) *(Form 4 • Accession 0002070264-26-000013)*
-- **2026-12-29** — Sever Michal  (CIK 0002110874) *(Form 4 • Accession 0001976408-26-001087)*
-- **2026-12-29** — Manor Sagit  (CIK 0001999977) *(Form 4 • Accession 0001976408-26-001086)*
-- **2026-12-29** — Tepper Oren  (CIK 0002081585) *(Form 4 • Accession 0001976408-26-001085)*
+- **2026-12-30** — Flynn Katherine E  (CIK 0002162273) *(Form 4 • Accession 0002162273-26-000008)*
+- **2026-12-30** — Jeanine M. Carson Living Trust  (CIK 0002165232) *(Form 4 • Accession 0002162082-26-000012)*
+- **2026-12-30** — Rogers Alfred Tate Jr  (CIK 0002136327) *(Form 4 • Accession 0002136327-26-000007)*
+- **2026-12-30** — Portman David J.  (CIK 0002126186) *(Form 4 • Accession 0002126186-26-000003)*
+- **2026-12-30** — O'Hara John Charles  (CIK 0002110281) *(Form 4 • Accession 0002110281-26-000033)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [SEC Form 4 Insider Cluster Buy & Sell Monitor](https://apify.com/gdz/sec-form-4-insider-cluster-monitor)
 
