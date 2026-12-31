@@ -1,4 +1,4 @@
-# Daily US Public-Registry Filings Digest (2026-12-30)
+# Daily US Public-Registry Filings Digest (2026-12-31)
 
 Automated daily preview of live **SEC Form D private raises**, **SEC 8-K corporate events**, **USASpending GovCon recompete contracts**, **USPTO/USITC Section 337 IP notices**, **SEC Form 4 insider filings**, and **openFDA recalls & shortages**.
 
@@ -15,11 +15,11 @@ Use the full **Apify API / MCP / n8n Actors** below for historical amendment dif
 | **FDA Recalls, Drug Shortages & 510(k) Monitor** | `gdz/fda-recalls-shortages-510k-monitor` | [Open on Apify Store](https://apify.com/gdz/fda-recalls-shortages-510k-monitor) |
 
 ## 1. Latest SEC Form D / D/A Private Capital Raises
-- **2026-12-30** — Peakline Real Estate Rural QOZ Fund IV, L.P.  (CIK 0002172785) *(Form D • Chicago, IL)*
-- **2026-12-30** — WWP Member LLC  (CIK 0002172722) *(Form D • New York, NY)*
-- **2026-12-30** — Ethos Medical, Inc.  (CIK 0002172716) *(Form D • Atlanta, GA)*
-- **2026-12-30** — MP-Pixel Co-Invest LLC  (CIK 0002172687) *(Form D • Beverly Hills, CA)*
-- **2026-12-30** — Advest REIT Fund LLC  (CIK 0002172656) *(Form D • Newton, PA)*
+- **2026-12-31** — Oaken Investment Vehicle LLC  (CIK 0002172921) *(Form D • Indianapolis, IN)*
+- **2026-12-31** — PETRA 30TH ST INDUSTRIAL, LLC  (CIK 0002172909) *(Form D • Wichita, KS)*
+- **2026-12-31** — GMW Landline III SPV, LLC  (CIK 0002172865) *(Form D • Lewes, DE)*
+- **2026-12-31** — Arvi Onshore Fund LLC  (CIK 0002172859) *(Form D • Chicago, IL)*
+- **2026-12-31** — CROWDFUNZ 628 LLC  (CIK 0002172843) *(Form D • New York, NY)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [SEC Form D Funding Diff & Entity Monitor](https://apify.com/gdz/sec-form-d-funding-diff-monitor)
 
@@ -42,20 +42,20 @@ Use the full **Apify API / MCP / n8n Actors** below for historical amendment dif
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [GovCon Recompete & Federal Contract Intel](https://apify.com/gdz/govcon-recompete-award-monitor)
 
 ## 4. Latest USPTO & USITC Section 337 IP Notices
+- **2026-12-31** — Certain Semiconductor Devices, Products Containing Same, and Components Thereof II; Notice of Institution of I *(Notice)*
 - **2026-12-30** — Certain Vaporizer Devices, Cartridges Used Therewith, and Components Thereof II; Notice of Request for Submiss *(Notice)*
 - **2026-12-28** — Certain Beverage Brewing Products and Components Thereof; Notice of Commission Determination Not To Review an  *(Notice)*
 - **2026-12-23** — Certain Storage Containers and Toolboxes, Organizers, Component Boxes, and Coolers; Notice of a Commission Det *(Notice)*
 - **2026-12-23** — Certain Athletic Footwear; Notice of Institution of Investigation *(Notice)*
-- **2026-12-21** — Certain Wireless Communication Devices and Components Thereof; Notice of a Commission Determination to Review  *(Notice)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [US IP, Trademark & Patent Docket Monitor](https://apify.com/gdz/us-ip-trademark-patent-monitor)
 
 ## 5. Latest SEC Form 4 Insider Ownership Filings
-- **2026-12-30** — Flynn Katherine E  (CIK 0002162273) *(Form 4 • Accession 0002162273-26-000008)*
-- **2026-12-30** — Jeanine M. Carson Living Trust  (CIK 0002165232) *(Form 4 • Accession 0002162082-26-000012)*
-- **2026-12-30** — Rogers Alfred Tate Jr  (CIK 0002136327) *(Form 4 • Accession 0002136327-26-000007)*
-- **2026-12-30** — Portman David J.  (CIK 0002126186) *(Form 4 • Accession 0002126186-26-000003)*
-- **2026-12-30** — O'Hara John Charles  (CIK 0002110281) *(Form 4 • Accession 0002110281-26-000033)*
+- **2026-12-31** — HSIEH CHUNG HAN  (CIK 0002114106) *(Form 4 • Accession 0002114106-26-000004)*
+- **2026-12-31** — Villanueva Rodriguez Alfonso  (CIK 0002111103) *(Form 4 • Accession 0002111103-26-000053)*
+- **2026-12-31** — Finn Mark Steven  (CIK 0002064118) *(Form 4 • Accession 0002064118-26-000006)*
+- **2026-12-31** — Guerrero Paula L  (CIK 0002051485) *(Form 4 • Accession 0002051485-26-000010)*
+- **2026-12-31** — Pak Yeong Gwon  (CIK 0002050921) *(Form 4 • Accession 0002050921-26-000002)*
 
 -> **Get full enriched JSON + AI briefs via API / MCP / n8n:** [SEC Form 4 Insider Cluster Buy & Sell Monitor](https://apify.com/gdz/sec-form-4-insider-cluster-monitor)
 
